@@ -17,7 +17,7 @@ python3.12 -m venv .venv
 python -m pip install -r requirements.txt
 ~~~
 
-The default requirements include Numba and THRML/JAX. For fresh GPU baseline measurements on the NVIDIA host, install `requirements-gpu.txt` to add the CUDA 12 JAX backend. The Numba CUDA and MLIR collectors use the host CUDA toolkit. See [software timing and GPU collection](GENERATING.md#software-timing-and-gpu-collection) for setup and checks.
+On x86-64 Linux, `requirements.txt` installs Numba, THRML and the CUDA 12 JAX backend. Fresh GPU measurements require a host NVIDIA driver and CUDA toolkit. See [software timing and GPU collection](GENERATING.md#software-timing-and-gpu-collection) for setup and checks.
 
 Use a fresh output directory for each command. Results are written under the directory specified by --out. Preserve it to inspect output after a failure. A quick start on Water takes roughly a minute including compilation.
 

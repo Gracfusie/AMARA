@@ -101,9 +101,7 @@ Use `--figures 12 16` to select figures, or `--data-dir` and `--output-dir` to s
 
 ## Additional usage
 
-For fresh GPU baseline measurements, install `requirements-gpu.txt`. See the [GPU baseline installation instructions](docs/GENERATING.md#software-timing-and-gpu-collection).
-
-See the [reviewer guide](docs/README.md) and the [plotting guide](docs/PLOTTING.md) for more details.
+See the [reviewer guide](docs/README.md), the [GPU device checks](docs/GENERATING.md#software-timing-and-gpu-collection) and the [plotting guide](docs/PLOTTING.md) for more details.
 
 Use `python script/tools.pyz verify_current` to audit the simulated inputs and sweeps.
 The AE simulation runs through `sim/run_verilator.py` using `sim/ae_tb.sv` and `sim/ae_main.cpp`.

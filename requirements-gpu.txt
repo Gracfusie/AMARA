@@ -1,3 +1,0 @@
-# Fresh software baselines on Linux with an NVIDIA GPU.
--r requirements.txt
-jax[cuda12]==0.6.2

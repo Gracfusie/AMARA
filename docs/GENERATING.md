@@ -141,6 +141,15 @@ For the complete three AIA tables, collect the two policies into `captures/CASE/
 
 ## Software timing and GPU collection
 
+Install `requirements.txt` to get the Numba CPU collector and the pinned THRML/JAX stack. For GPU measurements on the Linux NVIDIA host, install the CUDA requirements in the same environment.
+
+```bash
+python -m pip install -r requirements-gpu.txt
+python -c 'import jax; from numba import cuda; assert jax.default_backend() == "gpu" and cuda.is_available(); print(jax.devices())'
+```
+
+The reference versions are Numba 0.65.0, JAX 0.6.2, Equinox 0.12.2 and THRML 0.1.4. The GPU requirements add the JAX CUDA 12 wheels. Use the host NVIDIA driver and CUDA toolkit for device access and for the Numba CUDA, MLIR and trajectory collectors. The evaluation used CUDA 12.8.
+
 ```bash
 python script/tools.pyz generate/benchmarks --backend amara --case Water --out compile
 python script/tools.pyz generate/benchmarks --backend numba-cpu --case Water --out cpu

@@ -1,10 +1,111 @@
 # AMARA
 
-For the HPCA 2027 Artifact Evaluation, start with the [reviewer guide](docs/README.md).
+## Abstract
 
-From the artifact root, run `bash script/collect.sh --simulation-only --jobs 12` to collect ten AMARA RTL sweeps per configuration for Figs. 10, 12, 14, 15 and 16. Raw measurements go to `run/measurements/` and figure tables go to `run/csv/`. Use `python script/tools.pyz verify_current` to audit the simulated inputs and sweeps. See the [measurement guide](docs/GENERATING.md#run-figures-1016-from-the-artifact-root).
+AMARA (Architecture for Markovian and Randomized Algorithms) compiles graphical probabilistic models and MCMC algorithms into partitioned, phased update programs for a sampling accelerator. The artifact contains
 
-Run `bash script/plot.sh` to draw the archived tables in `out/csv/`, or pass `--source fresh` to draw the tables collected in `run/csv/`. See the [plotting guide](docs/PLOTTING.md).
+1. The SystemVerilog RTL source for the hardware design
+2. The customized compiler to generate and optimize the sampling programs
+3. Synthesis scripts for the power and area evaluation
+4. A cycle-accurate Verilator simulation of the RTL for accelerator performance evaluation
+5. Python scripts for baseline performance evaluation, and for plotting after data extraction
+
+These enable the reproduction of the evaluation results in Figs. 10–16 and Table 1.
+
+## Hardware dependencies
+
+The experiments run on an x86-64 machine. The workflow requires approximately 32 GiB of disk space and 16 GiB of RAM.
+We measured the CPU and GPU baselines on a server with two Intel Xeon Platinum 8470Q CPUs and one NVIDIA GeForce RTX 5090 GPU.
+
+## Software dependencies
+
+The artifact runs on x86-64 Linux and requires Python 3.12, GNU Make, and a C++20 compiler with coroutine support. Installing `requirements.txt` provides the Python dependencies for the CPU and GPU baselines and Verilator 5.048 for RTL simulation.
+The Verilator wheel requires Perl on `PATH`.
+
+We measured the GPU baselines with NVIDIA driver 595.71.05 and CUDA Toolkit 12.8 (`nvcc` 12.8.93).
+
+Fresh synthesis requires licensed Synopsys Design Compiler (R-2020.09-SP4 for the archived run) and the TSMC 5FFP standard-cell library in `.db` format. Python alone can extract Table I from the archived reports in `out/report`. If the CPU/GPU environment is unavailable, please also refer to the record file attached at `out/baseline-record`.
+
+## Data sets
+
+All application problems (GSet, SATLIB, COLOR, Bayesian networks, Pegasus and Zephyr) are provided in `app/`. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) for sources and data terms.
+
+## Installation
+
+On Linux, with Python 3.12 and Perl on `PATH`, run the following commands from the extracted release directory:
+
+```bash
+python3.12 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+This installs the Python dependencies and Verilator 5.048.
+
+The release includes the ready-to-use `compiler/bin/amara-compile`.
+To rebuild it from source during installation, run:
+
+```bash
+./compiler/build_native.sh \
+  run/native-build
+```
+
+The script downloads the pinned PyMetis source archive for its METIS C library and writes the executable to `run/native-build/amara-compile`.
+
+## Experiment workflow
+
+Run the commands below from the extracted artifact root.
+
+**Synthesize B=32 and report hierarchical power.**
+
+```bash
+export GGG_TARGET_LIBRARY=/path/lib.db
+bash syn/run_label_memory_asic.sh \
+  32 run/syn32
+(cd run/syn32 && \
+  dc_shell -f ../../syn/table1_power.tcl)
+```
+
+**Extract Table I.** Print power and area for EU, SU, Network and Total. Use `r=run/syn32` for a fresh run.
+
+```bash
+r=out/report
+python script/extract_table1.py \
+  "$r/area_hier.rpt" \
+  "$r/component-power.rpt"
+```
+
+**Collect fresh data for Figs. 10–16.** The following command compiles the AMARA workloads, simulates the RTL, measures the CPU/GPU baselines, and collects Fig. 13 trajectories. Set the tool paths and the prebuilt AIA simulator path as described in [docs/GENERATING.md](docs/GENERATING.md).
+
+```bash
+bash script/collect.sh \
+  --figures 10 11 12 13 14 15 16 \
+  --measure-baselines \
+  --trajectory-device cuda \
+  --tool-dir "$LLVM_SPIRV_BIN" \
+  --libdevice "$LIBDEVICE_BC" \
+  --aia-build "$AIA_BUILD"
+```
+
+For a ten-sweep AMARA-only run of Figs. 10, 12, and 14–16, use `bash script/collect.sh --simulation-only`.
+Raw measurements and figure data are saved in `run/measurements/` and `run/csv/`, respectively.
+
+## Evaluation and expected results
+
+Choose the source of the figure data when plotting.
+
+- **Archived data (default).** Run `bash script/plot.sh --source archived` to read the bundled CSVs in `out/csv/` and render Figs. 10–16 to `run/figures/archived/`.
+- **Fresh data.** After collection, run `bash script/plot.sh --source fresh` to read `run/csv/` and render the completed figures to `run/figures/fresh/`. The AMARA-only run uses the archived CPU/GPU and external accelerator measurements for its comparisons.
+
+Use `--figures 12 16` to select figures, or `--data-dir` and `--output-dir` to specify the input and output directories.
+
+## Additional usage
+
+For fresh GPU baseline measurements, install `requirements-gpu.txt`. See the [GPU baseline installation instructions](docs/GENERATING.md#software-timing-and-gpu-collection).
+
+See the [reviewer guide](docs/README.md) and the [plotting guide](docs/PLOTTING.md) for more details.
+
+Use `python script/tools.pyz verify_current` to audit the simulated inputs and sweeps.
 The AE simulation runs through `sim/run_verilator.py` using `sim/ae_tb.sv` and `sim/ae_main.cpp`.
 
 For example, run the Figure 1 plotting script from the artifact root after installing the Python dependencies:
@@ -20,13 +121,13 @@ GGIR compiler, RTL, simulation environment, software sampler, and synthesis
 scripts for a general-purpose accelerator architecture for Gibbs sampling and
 related Markovian randomized algorithms.
 
-The commands below assume Linux, Bash, GNU Make, a C++17 compiler, and Python
-3.12. RTL simulation uses Verilator 5, and synthesis uses Synopsys Design
+The commands below assume Linux, Bash, GNU Make, a C++20 compiler with coroutine
+support, and Python 3.12. RTL simulation uses Verilator 5, and synthesis uses Synopsys Design
 Compiler. The EDA tools and technology libraries are not included.
 
 RTL headers and memory primitives live in `src/include/` and `src/macro/`. Compiler defaults and case-specific settings live in `compiler/config/`. Lookup-table and mesh preparation utilities run through `script/tools.pyz`.
 
-## Environment
+### Environment
 
 ```bash
 python3 -m venv ggvenv
@@ -37,7 +138,7 @@ python3 -m pip install -r software/requirements.txt
 All commands in the following sections start at the repository root unless a
 different directory is shown.
 
-## Generate IR
+### Generate IR
 
 Generate GGIR for the bundled ASIA Bayesian network:
 
@@ -49,7 +150,7 @@ The generated IR is
 `compiler/frontend_gen/bn_1_small_net_asia.ggir`. The GGIR contains its factor
 data inline.
 
-## Generate machine code
+### Generate machine code
 
 Run the Python backend and convert its outputs to RTL-loadable HEX files:
 
@@ -78,10 +179,10 @@ make back_end_p APP_TYPE=bn APP=1_small_net_asia \
   GEN_MCI_CONFIG="$PWD/compiler/config/gen_mci_new_lmem_config.txt"
 ```
 
-## RTL simulation
+### RTL simulation
 
 Generate the IR and machine code, then run the compiled images with Verilator 5,
-GNU Make and a C++17 compiler. From the repository root:
+GNU Make and a C++20 compiler with coroutine support. From the repository root:
 
 ```bash
 name=bn_1_small_net_asia
@@ -114,7 +215,7 @@ instruction images. These widths are part of the executable image format.
 
 For the eleven Figure 12 workloads, use the RTL configurations and compiled images listed in the [reviewer guide](docs/README.md).
 
-## Software simulation
+### Software simulation
 
 The software sampler consumes the same generated GGIR:
 
@@ -128,7 +229,7 @@ python3 main.py \
 Sampler mode, iteration count, temperature schedule, seed, and output options
 are controlled by the JSON configuration file.
 
-## Synthesis
+### Synthesis
 
 Point Design Compiler at a licensed Liberty `.db` standard-cell library, then
 use the following scripts to reproduce the legacy FPGA-memory-wrapper configuration:

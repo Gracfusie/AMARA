@@ -6,7 +6,7 @@ Run `bash script/collect.sh --simulation-only --jobs 12` for the standalone ten-
 
 ## Install and run
 
-Use x86-64 Linux, Python 3.12 with venv and pip, Perl, GNU Make, a C++17 compiler, unzip and GNU coreutils. On our test host, AlmaLinux 8.10, GCC 8.5 and Make 4.2.1 were sufficient. For one full default Figures 10–16 run, budget 4–8 CPU cores, 16 GiB of system RAM and 32 GiB of free disk. This planning estimate assumes one figure at a time, `--jobs 4`, and retained build cache and traces. Archived GPU measurements are included. Fresh GPU measurements require a CUDA-capable NVIDIA GPU; the evaluation used an RTX 5090. Verilator is available through the pinned Linux Python wheel. An explicit VERILATOR environment variable selects another installation. Install the packages once with internet access, then run the experiments offline.
+Use x86-64 Linux, Python 3.12 with venv and pip, Perl, GNU Make, a C++20 compiler with coroutine support, unzip and GNU coreutils. For one full default Figures 10–16 run, budget 4–8 CPU cores, 16 GiB of system RAM and 32 GiB of free disk. This planning estimate assumes one figure at a time, `--jobs 4`, and retained build cache and traces. Archived GPU measurements are included. Fresh GPU measurements require a CUDA-capable NVIDIA GPU; the evaluation used an RTX 5090. Verilator is available through the pinned Linux Python wheel. An explicit VERILATOR environment variable selects another installation. Install the packages once with internet access, then run the experiments offline.
 
 ~~~bash
 unzip amara-hpca2027-ae.zip
@@ -16,6 +16,8 @@ python3.12 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 ~~~
+
+The default requirements include Numba and THRML/JAX. For fresh GPU baseline measurements on the NVIDIA host, install `requirements-gpu.txt` to add the CUDA 12 JAX backend. The Numba CUDA and MLIR collectors use the host CUDA toolkit. See [software timing and GPU collection](GENERATING.md#software-timing-and-gpu-collection) for setup and checks.
 
 Use a fresh output directory for each command. Results are written under the directory specified by --out. Preserve it to inspect output after a failure. A quick start on Water takes roughly a minute including compilation.
 
@@ -113,7 +115,7 @@ Run the frontend, METIS backend and Verilator on a newly compiled mapping. This 
 python script/tools.pyz generate/rtl_scaling --case G6 --blocks 4 --sweeps 3 --out compiled-g6
 ~~~
 
-The original CPU, RTX 5090, and compiler wall times are archived measurements. Use script/tools.pyz generate/chain_scaling to measure the current Numba sampler on another host (install numba==0.64.0 for this optional experiment). Hardware, thread count and compilation state affect timing.
+The original CPU, RTX 5090, and compiler wall times are archived measurements. Use `script/tools.pyz generate/chain_scaling` to measure the current Numba sampler on another host. The earlier run of this optional experiment used Numba 0.64.0. Hardware, thread count and compilation state affect timing.
 
 For optional Fig. 13 recollection on an RTX 5090, use NVIDIA's driver and CUDA 12.8 (nvcc 12.8.93, sm_120). With nvcc on PATH the command below builds the collector and checks every sampled value and endpoint against the selected archive. Use --case to recollect a workload or --case all for the 45 stored experiment configurations. This optional path requires GPU hardware. The CPU figure analysis reads saved trajectories. For new trajectories without GPU hardware, the same collector accepts --device cpu and compares every sample and endpoint.
 

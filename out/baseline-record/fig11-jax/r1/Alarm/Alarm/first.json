@@ -1,0 +1,12 @@
+{
+  "name": "alarm",
+  "variables": 37,
+  "states": 4,
+  "pairwise": 37,
+  "blocks": 12,
+  "chains": 1,
+  "compile_seconds": 16.1924126050435,
+  "avg_seconds": 0.053181188025822244,
+  "samples_per_second": 3760.7283218812177,
+  "var_updates_per_second": 761829.5398050877
+}

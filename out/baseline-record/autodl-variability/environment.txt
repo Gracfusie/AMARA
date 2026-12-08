@@ -1,0 +1,17 @@
+autodl-container-2bd14bacf3-a3140828
+2500000 100000
+name, driver_version
+NVIDIA GeForce RTX 5090, 595.71.05
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+Python 3.12.3
+llvmlite                       0.47.0
+numba                          0.65.0
+numpy                          2.4.4
+jax                            0.6.2
+jaxlib                         0.6.2
+thrml                          0.1.4
+96636764160

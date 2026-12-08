@@ -1,0 +1,12 @@
+{
+  "name": "pegasus8",
+  "variables": 1288,
+  "states": 2,
+  "pairwise": 8804,
+  "blocks": 8,
+  "chains": 1,
+  "compile_seconds": 6.801375966053456,
+  "avg_seconds": 0.04354601291318735,
+  "samples_per_second": 4592.84298653741,
+  "var_updates_per_second": 32387810.17246451
+}

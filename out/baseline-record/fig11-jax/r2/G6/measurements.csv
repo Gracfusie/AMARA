@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+G6,jax,first,1,15.45929729193449,3.994354620420982,ff8c561ccdfef8ea38314ebbcdf3241356e5ee030c220814fdf191510e35d981

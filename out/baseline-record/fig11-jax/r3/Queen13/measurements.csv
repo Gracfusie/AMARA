@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Queen13,jax,first,1,22.375156994909048,1.4755294491566153,e115cd651a0f25f5ac89dcf3bc394b51026c47b96fe7e74110e395bc3653876a

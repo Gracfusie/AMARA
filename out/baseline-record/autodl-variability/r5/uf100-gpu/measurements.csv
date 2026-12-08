@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+uf100,numba-gpu,first,1,0.43406964209862053,0.08124829076508439,731da6593317e0a8ba585208da1f001ee0fd3e88c48cecbf21581771937166ea

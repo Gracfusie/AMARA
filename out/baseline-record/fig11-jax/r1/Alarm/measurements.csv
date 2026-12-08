@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Alarm,jax,first,1,16.1924126050435,0.7618295398050877,26964c2c57349db024c9cfe9035819e90a8e786d0340e63acf753f35caaee16f

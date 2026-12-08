@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Water,numba-cpu,replicated,8192,2.3798944482114166,16.75310299800493,287c2f25ca75af957808cfb2785fa7b8a599ce29059e244a42a5b7c298575249

@@ -1,0 +1,12 @@
+{
+  "name": "G6",
+  "variables": 800,
+  "states": 2,
+  "pairwise": 19176,
+  "blocks": 17,
+  "chains": 1,
+  "compile_seconds": 15.45929729193449,
+  "avg_seconds": 0.21930952137336135,
+  "samples_per_second": 911.9531096851557,
+  "var_updates_per_second": 3994354.620420982
+}

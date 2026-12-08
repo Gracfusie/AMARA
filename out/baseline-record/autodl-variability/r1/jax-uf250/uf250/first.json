@@ -1,0 +1,12 @@
+{
+  "name": "3sat",
+  "variables": 250,
+  "states": 2,
+  "pairwise": 1065,
+  "blocks": 12,
+  "chains": 1,
+  "compile_seconds": 12.562004995066673,
+  "avg_seconds": 0.08212671630705397,
+  "samples_per_second": 2435.2611305222945,
+  "var_updates_per_second": 3333263.6724023903
+}

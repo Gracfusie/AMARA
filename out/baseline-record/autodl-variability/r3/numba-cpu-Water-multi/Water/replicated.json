@@ -1,0 +1,21 @@
+{
+  "mode_tag": "replicated",
+  "requested": "cpu.chromatic",
+  "active": "cpu.chromatic",
+  "parallel_chains": 8192,
+  "numba_enabled": true,
+  "num_colors": 7,
+  "max_parallel_vars": 6,
+  "sweeps": 700,
+  "repeats": 3,
+  "throughput_median": 511203.701229899,
+  "throughput_mean": 516043.51925056556,
+  "elapsed_median": 11.217446169117466,
+  "elapsed_mean": 11.114256395725533,
+  "numba_compile_seconds": 2.490695393877104,
+  "throughputs": [
+    511203.701229899,
+    525916.9899310106,
+    511009.866590787
+  ]
+}

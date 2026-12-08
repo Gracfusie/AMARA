@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Water,numba-gpu,first,1,0.5668945189099759,0.035090623891419974,287c2f25ca75af957808cfb2785fa7b8a599ce29059e244a42a5b7c298575249

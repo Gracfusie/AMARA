@@ -1,0 +1,25 @@
+autodl-container-2bd14bacf3-a3140828
+2026-12-07T19:30:31+08:00
+Model name:                      Intel(R) Xeon(R) Platinum 8470Q
+2500000 100000
+96636764160
+name, driver_version, clocks.current.graphics [MHz], clocks.max.graphics [MHz]
+NVIDIA GeForce RTX 5090, 595.71.05, 2400 MHz, 3090 MHz
+nvcc: NVIDIA (R) Cuda compiler driver
+Copyright (c) 2005-2025 NVIDIA Corporation
+Built on Fri_Feb_21_20:23:50_PST_2025
+Cuda compilation tools, release 12.8, V12.8.93
+Build cuda_12.8.r12.8/compiler.35583870_0
+Python 3.12.3
+llvmlite                       0.47.0
+networkx                       2.8.8
+numba                          0.65.0
+numpy                          2.4.4
+pymetis                        2025.2.2
+equinox                        0.13.8
+jax                            0.12.1
+jax-cuda12-pjrt                0.12.1
+jax-cuda12-plugin              0.12.1
+jaxlib                         0.12.1
+jaxtyping                      0.3.11
+thrml                          0.1.4

@@ -1,0 +1,13 @@
+autodl-container-2bd14bacf3-a3140828
+2026-12-07T23:41:22+08:00
+name, driver_version
+NVIDIA GeForce RTX 5090, 595.71.05
+2500000 100000
+Python 3.12.3
+equinox                        0.12.2
+jax                            0.6.2
+jaxlib                         0.6.2
+thrml                          0.1.4
+ae453cd813df71b553f7e2cc277428297a847efc561d5acd4c6938824075757d  ae/generate/benchmarks.py
+de437553e5919beddafc4d6d02220fba7804f0e7b131047eac4767d6ab52b46e  ae/inputs/generation/software-sources.zip
+fig11-jax-errors-hEwTQk

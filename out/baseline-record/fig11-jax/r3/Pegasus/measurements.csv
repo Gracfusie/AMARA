@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Pegasus,jax,first,1,6.801375966053456,32.38781017246451,94e62d6304cb53503dc2f26dd4042c3e055eaf49601558c77dcdbb74fb53f4f9

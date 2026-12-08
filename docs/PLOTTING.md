@@ -1,13 +1,19 @@
 # Plot Figures 10–16
 
-Run from the artifact root. Each script reads its `fig-NN-component.csv` tables from `out/csv/` and writes one PDF. The default output is `figN.pdf` in the current directory.
+Run from the artifact root.
 
 ```sh
-python script/plot_fig_10.py --output results/fig10.pdf
-python script/plot_fig_12.py --output results/fig12.pdf
+bash script/plot.sh --source archived
+bash script/collect.sh --simulation-only --jobs 12
+bash script/plot.sh --source fresh
 ```
 
-The bundled CSVs are the golden results from AutoDL, including the native-compiler timings for the AMARA series in Fig. 11. Run `python script/tools.pyz run_experiments --out review` to regenerate the current AMARA measurement tables and draw the corresponding PDFs. To draw from a saved copy of the tables, pass its directory with `--data-dir`. See the [measurement commands](GENERATING.md#run-figures-1016-from-the-artifact-root).
+- `archived` is the default. It reads `out/csv/` and renders Figs. 10–16 to `run/figures/archived/`.
+- `fresh` reads `run/csv/` and renders figures with a complete set of collected tables to `run/figures/fresh/`. The AMARA-only run supplies Figs. 10, 12, and 14–16 with the archived comparison inputs.
+
+Use `--figures 12 16` to select figures. Use `--run-dir run/try-2` to select a run collected with `--out run/try-2`. Override the table directory with `--data-dir` or the PDF directory with `--output-dir`.
+
+The individual `script/plot_fig_*.py` scripts also accept `--data-dir` and `--output`. They read the bundled tables by default. See the [measurement commands](GENERATING.md#run-figures-1016-from-the-artifact-root) for full fresh collection.
 
 The Figure 12 and Figure 15 scripts export unmarked panels.
 

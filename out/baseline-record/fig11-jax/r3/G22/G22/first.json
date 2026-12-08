@@ -1,0 +1,12 @@
+{
+  "name": "G22",
+  "variables": 2000,
+  "states": 2,
+  "pairwise": 19990,
+  "blocks": 10,
+  "chains": 1,
+  "compile_seconds": 10.03799282782711,
+  "avg_seconds": 0.0839876898098737,
+  "samples_per_second": 2381.301360386838,
+  "var_updates_per_second": 26075249.896235876
+}

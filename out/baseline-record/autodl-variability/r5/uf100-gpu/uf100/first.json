@@ -1,0 +1,21 @@
+{
+  "mode_tag": "first",
+  "requested": "gpu.chromatic",
+  "active": "gpu.chromatic",
+  "parallel_chains": 1,
+  "numba_enabled": true,
+  "num_colors": 10,
+  "max_parallel_vars": 12,
+  "sweeps": 700,
+  "repeats": 3,
+  "throughput_median": 812.4829076508438,
+  "throughput_mean": 814.8628361904711,
+  "elapsed_median": 0.8615565858781338,
+  "elapsed_mean": 0.8590744606529673,
+  "numba_compile_seconds": 0.43406964209862053,
+  "throughputs": [
+    810.0922777387309,
+    822.0133231818385,
+    812.4829076508438
+  ]
+}

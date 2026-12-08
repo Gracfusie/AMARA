@@ -1,0 +1,2 @@
+case,backend,endpoint,chains,compile_seconds,msps,model_sha256
+Andes,jax,first,1,22.62214343296364,2.3983018283245525,6b23cd065d82a65b23ebfe4fc193dd6a07318fd6ce9cdbe6c4288d9dcb799849

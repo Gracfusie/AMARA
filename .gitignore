@@ -8,6 +8,7 @@
 *.ggir
 *.gg
 *.bin
+!/app/inputs/fig13/cuda/inputs/*.bin
 *_exe
 /compile_gen
 /compiler/frontend_gen/
@@ -31,10 +32,12 @@ ggvenv/
 __pycache__/
 
 # Generated paper-support plots and experiment outputs.
+/run/
 /output/
 /out/*
 !/out/report/
 !/out/csv/
+!/out/baseline-record/
 /out/csv/.collect-*/
 /out/csv/*-case-*.csv
 /out/csv/*-point-*.csv

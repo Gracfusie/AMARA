@@ -1,0 +1,21 @@
+{
+  "mode_tag": "seq",
+  "requested": "cpu.sequential",
+  "active": "cpu.sequential",
+  "parallel_chains": 1,
+  "numba_enabled": true,
+  "num_colors": 10,
+  "max_parallel_vars": 1,
+  "sweeps": 700,
+  "repeats": 3,
+  "throughput_median": 1750.8267882845423,
+  "throughput_mean": 1747.3281558439842,
+  "elapsed_median": 0.39981110906228423,
+  "elapsed_mean": 0.4006326883876075,
+  "numba_compile_seconds": 1.1775110592134297,
+  "throughputs": [
+    1760.7685338262893,
+    1750.8267882845423,
+    1730.389145421121
+  ]
+}

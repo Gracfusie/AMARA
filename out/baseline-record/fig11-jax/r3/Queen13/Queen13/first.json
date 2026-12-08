@@ -1,0 +1,12 @@
+{
+  "name": "queen13_13",
+  "variables": 169,
+  "states": 13,
+  "pairwise": 3328,
+  "blocks": 23,
+  "chains": 1,
+  "compile_seconds": 22.375156994909048,
+  "avg_seconds": 0.12541599905428788,
+  "samples_per_second": 1594.692874179693,
+  "var_updates_per_second": 1475529.4491566154
+}

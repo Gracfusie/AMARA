@@ -1,0 +1,12 @@
+{
+  "name": "G49",
+  "variables": 3000,
+  "states": 2,
+  "pairwise": 6000,
+  "blocks": 2,
+  "chains": 1,
+  "compile_seconds": 2.7743246001191437,
+  "avg_seconds": 0.010306208006416758,
+  "samples_per_second": 19405.779494793605,
+  "var_updates_per_second": 318739928.20198494
+}

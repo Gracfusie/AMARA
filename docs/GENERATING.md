@@ -5,29 +5,34 @@ Run these commands at the artifact root after installing `requirements.txt`. The
 ## Run Figures 10–16 from the artifact root
 
 ```bash
-python script/tools.pyz run_experiments --out review --jobs 12
-python script/tools.pyz verify_current --out review
+bash script/collect.sh --simulation-only --jobs 12
+python script/tools.pyz verify_current
+bash script/plot.sh --source fresh
 ```
 
-The default run covers Figures 10, 11, 12, 14, 15 and 16. Full figure stages write `out/csv/fig-NN-component.csv` and `review/figures/figN.pdf`. The default Fig. 14 stage writes the AMARA measurements under `review/measurements/fig14/all/`. The comparison panels additionally require the independent CV32E40P and AIA baselines. The default Fig. 11/12 software baselines come from the repository's Numba revision, the JAX timing workbook and the archived MLIR GPU dispatch timings. Fig. 13 is a separate software-trajectory experiment and its image-calibrated rates have their own provenance.
+The simulation-only workflow runs ten sweeps per configuration for Figs. 10, 12, 14, 15 and 16. Fig. 10 models the steady window from sweeps 2–10. The collector audits the raw measurements in `run/measurements/` and assembles the figure tables in `run/csv/`. The derived ratios use the archived software and external CV32E40P/AIA measurements. Fig. 14 records whether the current AMARA mapping and initial labels match the fixed CV32E40P firmware inputs. Compiler-derived fields for the simulated images are available in the raw reports. Use `bash script/plot.sh --source archived` to draw the bundled results from `out/csv/`.
 
-`script/tools.pyz` bundles the experiment commands. It extracts its own Python and C++ sources under `output/tool-cache/` for the build and simulation subprocesses. Run `python script/tools.pyz run_experiments --help` for the top-level options. The individual `plot_fig_*.py` scripts read their shared plotting functions directly from the bundle.
+Without `--simulation-only`, the default selection is Figs. 10, 11, 12, 14, 15 and 16. Fig. 14 uses archived external accelerator measurements by default. Pass `--aia-build` to measure them. The default Fig. 11/12 software baselines come from the Numba revision, the JAX timing workbook and archived MLIR GPU dispatch times. Fig. 13 is a separate software-trajectory experiment with its own rate calibration. Select it explicitly and pass `--trajectory-device` to collect it.
 
-To run the licensed synthesis flow and obtain new software, trajectory and AIA measurements in the same invocation, set `GGG_TARGET_LIBRARY` to a licensed standard-cell `.db` file, install the CPU/GPU dependencies below, and use a prebuilt AIA simulator.
+`script/tools.pyz` bundles the experiment commands and extracts sources for subprocesses under `run/tool-cache/`. Run `bash script/collect.sh --help` and `bash script/plot.sh --help` for the two entry points.
+
+For fresh synthesis, software baselines, Fig. 13 trajectories and Fig. 14 external comparisons, set `GGG_TARGET_LIBRARY` to a licensed standard-cell database, install the CPU/GPU dependencies below, and use a prebuilt AIA simulator.
 
 ```bash
-python script/tools.pyz run_experiments --out review-live \
+bash script/collect.sh --out run/live \
+  --figures 10 11 12 13 14 15 16 \
   --synthesize --measure-baselines --trajectory-device cuda \
-  --aia-build aia-build --tool-dir "$LLVM_SPIRV_BIN" --libdevice "$LIBDEVICE_BC"
+  --aia-build "$AIA_BUILD" --tool-dir "$LLVM_SPIRV_BIN" --libdevice "$LIBDEVICE_BC"
+bash script/plot.sh --source fresh --run-dir run/live
 ```
 
-These options can also be used independently. The synthesis step writes 32-block ASIC logic reports under `review-live/synthesis`. It preserves SRAM instances for separate memory estimates. Fresh timings and the current Fig. 16 broadcast configuration can yield different values from the rebuttal figures.
+The options can also be used independently. Synthesis writes 32-block ASIC logic reports to `run/live/synthesis`. It preserves SRAM instances for separate memory estimates. Fresh wall-clock timings vary with the execution environment.
 
-Run `python script/tools.pyz generate_fig_data FIGURE STAGE`. Omitting the stage runs the measurements and collects the CSVs. The default scope is all workloads for that figure. A single `--case Water` or scheduling `--point 15a:G6:4:balance` adds a suffix to the component name in `out/csv/`, such as `fig-11-compile-times-case-water.csv` or `fig-15-scheduling-point-15a-g6-4-balance.csv`. The plotting scripts load the full-scope filenames.
+Use `python script/tools.pyz generate_fig_data FIGURE STAGE` to run individual stages. Omitting the stage runs the measurements and collects the CSVs. The default scope is all workloads for that figure. A single `--case Water` or scheduling `--point 15a:G6:4:broadcast` adds a suffix to the component name in `run/csv/`. The plotting scripts load the full-scope filenames.
 
 | Figure | Available stages before `collect` | What runs |
 |---|---|---|
-| 10 | `compile`, `simulate` | Instrumented AMARA, 100 sweeps per workload, then external-memory replay. The launcher retains full precision for the 150 ns spill bars. |
+| 10 | `compile`, `simulate` | Instrumented AMARA, ten sweeps per workload, then external-memory replay. The launcher retains full precision for the 150 ns spill bars. |
 | 11 | `compile`, `cpu`, `gpu` | Wall-clock time for `compiler/bin/amara-compile`, plus the Numba CPU, Numba CUDA and THRML/JAX GPU compile times. |
 | 12 | `compile`, `simulate`, `cpu`, `gpu` | Native compiler, current AMARA RTL, and Numba CPU/CUDA, JAX and MLIR GPU throughput. Supply the two tool paths below for a live GPU run. |
 | 13 | `compile`, `simulate` | Build and run the trajectory collectors, then compute ESS and success intervals. The device defaults to CUDA (`sm_120`). Use `--device cpu` for the OpenMP implementation. |
@@ -41,10 +46,10 @@ For example, these commands compile once, run the full Fig. 10 simulation with t
 python script/tools.pyz generate_fig_data 10 compile
 python script/tools.pyz generate_fig_data 10 simulate
 python script/tools.pyz generate_fig_data 10 collect
-python script/plot_fig_10.py --output out/figures/fig10.pdf
+bash script/plot.sh --source fresh --figures 10
 ```
 
-The default build directory is `out/build`. A simulation looks there first and builds any missing configurations. Cache entries depend on the build inputs and toolchain. A successful build is published under a lock. The single-figure command stores raw stages under `out/measurements` by default. Use a shared `--build-dir` for separate invocations and a new `--out` to repeat measurements. Reusing the same `--out` resumes stages for the same compiler, RTL, and tool sources. A changed source checksum requires a fresh measurement before collection. Keep it at the same absolute path across tasks. Rerun with a new output directory when changing the experimental environment or sources. Compilation time in Fig. 11 is itself a measurement.
+The defaults for the single-figure command are `run/build` for the build cache and `run/measurements` for raw stages. Use a shared `--build-dir` for separate invocations and a new measurement directory under `run/` to repeat measurements. Reusing the same path resumes stages with the same compiler, RTL and tool sources. A changed source checksum requires a fresh measurement before collection. Keep the same absolute path across stages of one run. Compilation time in Fig. 11 is itself a measurement.
 
 When Fig. 10 has completed its AMARA measurements in the same `--out` directory, Fig. 14 checks those sweep records and log checksums before reusing them. Run Fig. 10 first to share the results. A fresh Fig. 14 run starts its own AMARA measurement if no compatible result covers the requested workloads.
 
@@ -57,7 +62,7 @@ python script/tools.pyz generate_fig_data 15 all --point 15a:G6:4:balance
 
 Use Python 3.12 and the dependencies in `requirements.txt` for the RTL and analysis stages. The timing-enabled Verilator builds for Figs. 10 and 14 need a compiler with C++20 coroutine support. Set `CXX` to the desired compiler and put its tools on `PATH`. Live software stages additionally need the Numba CPU or NVIDIA CUDA environments described below. Fig. 12 uses 1,024 chains for the replicated JAX run unless `--jax-chains` is supplied. The original workbook omits this chain count.
 
-For the rebuttal's archived software timings, pass `--paper-software` to `all` or `collect` for Figs. 11 and 12. Fig. 11 combines them with native AMARA timing, and Fig. 12 combines them with measured RTL throughput. For Fig. 13, `--archived-traces` recomputes statistics from the bundled trajectories. Run `python script/tools.pyz verify_current --out review` to verify the compiler and RTL identities, completed sweep sequences and simulation log checksums. The separate `generate/verify` command compares historical tables to paper references. The [plotting notes](PLOTTING.md) give the font and rendering environments.
+For the rebuttal's archived software timings, pass `--paper-software` to `all` or `collect` for Figs. 11 and 12. Fig. 11 combines them with native AMARA timing, and Fig. 12 combines them with measured RTL throughput. For Fig. 13, `--archived-traces` recomputes statistics from the bundled trajectories. Run `python script/tools.pyz verify_current` to verify the compiler and RTL identities, completed sweep sequences and simulation log checksums. The separate `generate/verify` command compares historical tables to paper references. The [plotting notes](PLOTTING.md) give the font and rendering environments.
 
 ## December Numba revision
 
@@ -69,7 +74,7 @@ The default figure driver uses the revised Numba measurements in `app/inputs/num
 python script/tools.pyz generate/quick --out check --jobs 4
 ```
 
-This checks the G1 hardware point, Water throughput and the 100-sweep Water DRAM model, the G6 four-block scheduling point, and Water's native compiler time.
+This checks the G1 hardware point, Water throughput and the ten-sweep Water DRAM model, the G6 four-block scheduling point, and Water's native compiler time.
 
 The following table records the earlier paper reproduction and its validation windows.
 
@@ -88,21 +93,22 @@ The Fig. 16 suite compiles and simulates 30 G22 configurations. Use `python scri
 ## Collect individual points or full tables
 
 ```bash
-python script/tools.pyz generate/intro_rtl --case G1 --out g1
-python script/tools.pyz generate/introduction --rtl-rates g1/rates.csv --out intro
-python script/tools.pyz generate/external --case water --out dram
-python script/tools.pyz generate/cv32 --case water --amara-run dram --out cv
-python script/tools.pyz generate/aia --out aia
-python script/tools.pyz generate/quality --out quality
-python script/tools.pyz throughput --case all --out rtl
-python script/tools.pyz generate/endpoints --paper-sources --throughput rtl/throughput.csv --out paper
-python script/tools.pyz generate/verify intro dram cv aia quality paper
-python script/plot_fig_12.py --output out/figures/fig12.pdf
+python script/tools.pyz generate/intro_rtl --case G1 --out run/g1
+python script/tools.pyz generate/introduction --rtl-rates run/g1/rates.csv --out run/intro
+python script/tools.pyz generate/external --case water --out run/dram
+python script/tools.pyz generate/cv32 --case water --amara-run run/dram --out run/cv
+python script/tools.pyz generate/aia --out run/aia
+python script/tools.pyz generate/quality --out run/quality
+python script/tools.pyz throughput --case all --out run/rtl
+python script/tools.pyz generate/endpoints --paper-sources \
+  --throughput run/rtl/throughput.csv --out run/paper
+python script/tools.pyz generate/verify run/intro run/dram run/cv run/aia run/quality run/paper
+bash script/plot.sh --source archived --figures 12
 ```
 
 The GSet RTL run writes a standalone `fig1/data.csv` for its measured points using the original graph edge count and its measured sweeps. The introduction assembler accepts one or more `--rtl-rates` files and incorporates their points into the 197-row paper panel. Use `--case all` for the GSet RTL, external-memory and CV32E40P matrices. The DRAM suite saves raw addresses and both latency results for overflowing workloads. Queen13 can take much longer than Water. Use `--rtl-only` on the external experiment when collecting only the AMARA denominator for CV32E40P. The CV collector can also acquire its denominator itself. Use `verify.py --full RUN` to require every paper row in each supplied table. By default the verifier compares all columns by their experimental keys with relative tolerance 1e-11 and absolute tolerance 1e-12. Build/run log hashes identify each run and can change with tool banners or paths. The verifier checks their format and compares the underlying counters and trace/model hashes. For a new Fig. 1 observation it also allows the measurement attribution to change.
 
-The full Fig. 14 workflow starts with `python script/tools.pyz run_experiments --figures 14 --aia-build PATH`. It simulates the specialized CV32E40P firmware and captures native and tuned AIA runs. The CV table reports whether placement, colors and initial labels actually match the freshly compiled AMARA images. The independent AMARA controls also run by themselves using the commands below.
+The full Fig. 14 workflow starts with `bash script/collect.sh --figures 14 --aia-build PATH`. It simulates the specialized CV32E40P firmware and captures native and tuned AIA runs. The CV table reports whether placement, colors and initial labels actually match the freshly compiled AMARA images. The independent AMARA controls also run by themselves using the commands below.
 
 ```bash
 python script/tools.pyz generate/aia_amara --case water --out water-amara

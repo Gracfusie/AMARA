@@ -2,9 +2,9 @@
 
 For the HPCA 2027 Artifact Evaluation, start with the [reviewer guide](docs/README.md).
 
-From the artifact root, run `python script/tools.pyz run_experiments --out review --jobs 12` to compile and simulate with the current AMARA sources. Full figure stages write CSVs to `out/csv/` and PDFs to `review/figures/`. Use `python script/tools.pyz verify_current --out review` to audit the simulated inputs and sweeps. Use `python script/tools.pyz generate_fig_data N` to run one figure. The [measurement guide](docs/GENERATING.md#run-figures-1016-from-the-artifact-root) lists the per-figure stages, tool requirements and build reuse examples.
+From the artifact root, run `bash script/collect.sh --simulation-only --jobs 12` to collect ten AMARA RTL sweeps per configuration for Figs. 10, 12, 14, 15 and 16. Raw measurements go to `run/measurements/` and figure tables go to `run/csv/`. Use `python script/tools.pyz verify_current` to audit the simulated inputs and sweeps. See the [measurement guide](docs/GENERATING.md#run-figures-1016-from-the-artifact-root).
 
-The seven `script/plot_fig_*.py` scripts read `out/csv/`, which ships with the golden tables from the AutoDL run. The experiment tools share one entry point, `script/tools.pyz`. See the [plotting guide](docs/PLOTTING.md).
+Run `bash script/plot.sh` to draw the archived tables in `out/csv/`, or pass `--source fresh` to draw the tables collected in `run/csv/`. See the [plotting guide](docs/PLOTTING.md).
 The AE simulation runs through `sim/run_verilator.py` using `sim/ae_tb.sv` and `sim/ae_main.cpp`.
 
 For example, run the Figure 1 plotting script from the artifact root after installing the Python dependencies:

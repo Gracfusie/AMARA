@@ -1,0 +1,12 @@
+{
+  "name": "water",
+  "variables": 32,
+  "states": 4,
+  "pairwise": 32,
+  "blocks": 13,
+  "chains": 1,
+  "compile_seconds": 23.698971149977297,
+  "avg_seconds": 0.07356067661506434,
+  "samples_per_second": 2718.8439422135825,
+  "var_updates_per_second": 476341.4586758196
+}

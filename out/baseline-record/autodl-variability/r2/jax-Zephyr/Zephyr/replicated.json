@@ -1,0 +1,12 @@
+{
+  "name": "zephyr8",
+  "variables": 2176,
+  "states": 2,
+  "pairwise": 20328,
+  "blocks": 6,
+  "chains": 1024,
+  "compile_seconds": 6.087695005116984,
+  "avg_seconds": 1.396789638325572,
+  "samples_per_second": 146621.9353155482,
+  "var_updates_per_second": 1746795088.5753152
+}

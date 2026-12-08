@@ -1,0 +1,12 @@
+{
+  "name": "andes",
+  "variables": 223,
+  "states": 2,
+  "pairwise": 223,
+  "blocks": 7,
+  "chains": 1,
+  "compile_seconds": 21.3262393232435,
+  "avg_seconds": 0.10185428227608402,
+  "samples_per_second": 1963.5895077821501,
+  "var_updates_per_second": 2397395.519788922
+}

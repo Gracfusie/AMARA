@@ -1,0 +1,46 @@
+{
+  "G22": {
+    "targets": [
+      12691,
+      13025,
+      13225
+    ],
+    "basis": "independent pooled 16+16 restart pilot best=13358; not known optimum"
+  },
+  "G49": {
+    "targets": [
+      5700,
+      5850,
+      5940,
+      6000
+    ],
+    "basis": "fractions of proven bipartite optimum6000"
+  },
+  "Queen13": {
+    "targets": [
+      10,
+      5,
+      1,
+      0
+    ],
+    "basis": "predeclared conflicts bounds"
+  },
+  "uf100": {
+    "targets": [
+      5,
+      2,
+      1,
+      0
+    ],
+    "basis": "predeclared unsatisfied-clause bounds"
+  },
+  "uf250": {
+    "targets": [
+      5,
+      2,
+      1,
+      0
+    ],
+    "basis": "predeclared unsatisfied-clause bounds"
+  }
+}

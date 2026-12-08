@@ -1,0 +1,7 @@
+case,variables,aia_physical_cores,amara_blocks,aia_best_tested_cycles_per_sweep,amara_best_archived_mapping,amara_best_archived_cycles_per_sweep,aia_to_amara_same_frequency_cycles,placement_gain_fixed_dsatur,parallel_gain_same_placement_one_sweep,best_vs_direct_amara_mapping,scope
+queen13,169,16,4,48692.1,balance,6576.1,7.404403825975882,1.6042561318981932,5.2289235904925455,1.0738189562577913,"conditional cycle reference, not matched quality; best AIA among four tested mappings"
+uf100,100,16,4,37340.3,balance,923.1,40.450980392156865,1.6807818898080624,5.140378678740482,1.1415521567850284,"conditional cycle reference, not matched quality; best AIA among four tested mappings"
+uf250,250,16,4,77903.4,metis,1334.8,58.36335031465388,1.299705789477738,6.104694701876112,1.0890602977533717,"conditional cycle reference, not matched quality; best AIA among four tested mappings"
+alarm,37,16,4,12174.0,metis,214.1,56.8612797758057,1.212797765730245,3.21684519255292,1.0704862822408412,"conditional cycle reference, not matched quality; best AIA among four tested mappings"
+water,32,16,4,18590.9,balance,352.1,52.80005680204487,1.1767316267636316,2.894526922224684,1.0891242489605129,"conditional cycle reference, not matched quality; best AIA among four tested mappings"
+andes,223,16,4,45196.5,metis,341.1,132.50219876868954,1.267361410728707,4.46506759564064,1.1941942407044794,"conditional cycle reference, not matched quality; best AIA among four tested mappings"

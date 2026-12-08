@@ -1,0 +1,20 @@
+{
+  "iterations": 5000,
+  "burnin": 0,
+  "thin": 1,
+  "temperature": {
+    "type": "constant",
+    "temperature": 0.1
+  },
+  "backend": {
+    "device": "cpu",
+    "mode": "sequential"
+  },
+  "mfc_config": "./configs/mfc_hyperparams.json",
+  "init": "random",
+  "seed": 233,
+  "probability": false,
+  "verbose": true,
+  "stats": true,
+  "report_interval": 100
+}

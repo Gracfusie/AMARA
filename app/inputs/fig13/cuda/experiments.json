@@ -1,0 +1,677 @@
+{
+  "G22_AMARA_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "b6b8bc0bfd1dd7511a61a419a395e1219206d70768fadbacd9bf2b2560615937",
+    "npz_sha256": "70596881347bf05519852ef02aee3632d65211b9f4dbf56a1fc4c7d1ad9b4bec"
+  },
+  "G22_AMARA_same1000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "113011",
+      "1"
+    ],
+    "model_sha256": "b6b8bc0bfd1dd7511a61a419a395e1219206d70768fadbacd9bf2b2560615937",
+    "npz_sha256": "531a92594c8ebc34511e4d9228b784560acd8e5731559093d9679e199a59c040"
+  },
+  "G22_AMARA_same10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "122011",
+      "1"
+    ],
+    "model_sha256": "b6b8bc0bfd1dd7511a61a419a395e1219206d70768fadbacd9bf2b2560615937",
+    "npz_sha256": "bacf017f082bc0faa4673b6fff1294f4a2cc5c2db27e4eaf4a526d4846c60f2d"
+  },
+  "G22_AMARA_same200": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "112211",
+      "1"
+    ],
+    "model_sha256": "b6b8bc0bfd1dd7511a61a419a395e1219206d70768fadbacd9bf2b2560615937",
+    "npz_sha256": "4635f4b981f595f233a7d7d9cc5ea03d4a22c08f422d761253529d78828dff54"
+  },
+  "G22_AMARA_time_gpu10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "559151",
+      "2.0",
+      "1",
+      "122011",
+      "1"
+    ],
+    "model_sha256": "b6b8bc0bfd1dd7511a61a419a395e1219206d70768fadbacd9bf2b2560615937",
+    "npz_sha256": "c0151765b5d14f0597d50a49768774ddab0cade0c9bb310185f985c4cb300215"
+  },
+  "G22_GPU_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "9bdc94332dd1580a2587c0fe23c951849d47669efdb99ef4f846b426b631d2cb",
+    "npz_sha256": "8ced41bfb642d540ba4d4f9b3d7692a1616f6bbb10d0c1feb874bb3037279ae0"
+  },
+  "G22_GPU_same1000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "113011",
+      "1"
+    ],
+    "model_sha256": "9bdc94332dd1580a2587c0fe23c951849d47669efdb99ef4f846b426b631d2cb",
+    "npz_sha256": "e51badc9aff6147aea6225859ed488fe45a182a98256aaea41d62a8bca01cc12"
+  },
+  "G22_GPU_same10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "122011",
+      "1"
+    ],
+    "model_sha256": "9bdc94332dd1580a2587c0fe23c951849d47669efdb99ef4f846b426b631d2cb",
+    "npz_sha256": "f0d5bd18136f3ff1ebb6ced65f7ec0eebed6be3b64f20e8669ddc21701edd435"
+  },
+  "G22_GPU_same200": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "112211",
+      "1"
+    ],
+    "model_sha256": "9bdc94332dd1580a2587c0fe23c951849d47669efdb99ef4f846b426b631d2cb",
+    "npz_sha256": "8a5c1b50f1c1d2365d7fb7e4373862269b1578af000f93e33677cc1ce6c575d0"
+  },
+  "G49_AMARA_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "648dc88c41506dfebba89ae8b856131d9c89bded36c2a071983d578ba91864fc"
+  },
+  "G49_AMARA_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "6b7117b6c333bd3ffc7635a7804be63976e55934fbd1185573d5eecfe7ba0743"
+  },
+  "G49_AMARA_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "ce1c100814dea4ccc9b220764609b65b0cef788ad4b505db3c97442effc5e8fc"
+  },
+  "G49_AMARA_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "74271f5d66583d6bac9b769a9c88998aa23d7b7c3f50adaf50194818fce412ae"
+  },
+  "G49_AMARA_time_gpu10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "387501",
+      "2.0",
+      "1",
+      "102011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "23b3ebd40a64ea4a7c7f3dcb770ce6145ba2641f3df93be2e10637c0778e5df3"
+  },
+  "G49_GPU_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "dc70e8cd8937fca183601bb3424a2b76c9f7db959681d8e0ccee78a103379ad8"
+  },
+  "G49_GPU_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "4a988eb66109161280a1eb43ee2f15a83277d5aab43f25d4eb1b02f9099b2d31"
+  },
+  "G49_GPU_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "0ced2dd5330a673a3606b03a6a26daf1a46efdcec944e1012567e1a5221ad96e"
+  },
+  "G49_GPU_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "1"
+    ],
+    "model_sha256": "6eb9befac0accb83147c9707a21c8c61a887c0008d90814ba7e17575efb92b55",
+    "npz_sha256": "a342ce1930a549be754198800c8415e4bbb6dcaa103fdb4817ef286194fc7d95"
+  },
+  "Queen13_AMARA_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "f744efbd9676623dfbefc4f74b3ccfa3dc6e004bce10fc5e900af2bc4a8e26d3",
+    "npz_sha256": "8259ec28e1a1de7628a878e4cf2a5289db1ae953042c6fcc85607dcc3d601bd8"
+  },
+  "Queen13_AMARA_same1000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "133011",
+      "1"
+    ],
+    "model_sha256": "f744efbd9676623dfbefc4f74b3ccfa3dc6e004bce10fc5e900af2bc4a8e26d3",
+    "npz_sha256": "c15f7a11f3aa22e2463d3e9ead2986b4093469f4f3b7a0e352d5abeb436b9a09"
+  },
+  "Queen13_AMARA_same10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "142011",
+      "1"
+    ],
+    "model_sha256": "f744efbd9676623dfbefc4f74b3ccfa3dc6e004bce10fc5e900af2bc4a8e26d3",
+    "npz_sha256": "e62ab3f2ac72912f2f067895d4ced681852d76fe028ccf7752a6980fb58eef6f"
+  },
+  "Queen13_AMARA_same200": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "132211",
+      "1"
+    ],
+    "model_sha256": "f744efbd9676623dfbefc4f74b3ccfa3dc6e004bce10fc5e900af2bc4a8e26d3",
+    "npz_sha256": "eeb32a1c4a83d16e0fd47dd70c99d78db63904c32a466e3d0c9277dcab49b0a5"
+  },
+  "Queen13_AMARA_time_gpu10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "318254",
+      "2.0",
+      "1",
+      "142011",
+      "1"
+    ],
+    "model_sha256": "f744efbd9676623dfbefc4f74b3ccfa3dc6e004bce10fc5e900af2bc4a8e26d3",
+    "npz_sha256": "7a160cea6b12c3ca2bc4e6321479d8f541d6d49aa79e1cb0cc0e1f3ee6da7b11"
+  },
+  "Queen13_GPU_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "1"
+    ],
+    "model_sha256": "90f6c1320a2279177d774c74223fc3651d0d199c41f85130daceaa195ccfbc64",
+    "npz_sha256": "0b2b8cd23087cfc28e4f1408bec6e4347b966888dac7923a29d4cf4f0ed5aff9"
+  },
+  "Queen13_GPU_same1000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "133011",
+      "1"
+    ],
+    "model_sha256": "90f6c1320a2279177d774c74223fc3651d0d199c41f85130daceaa195ccfbc64",
+    "npz_sha256": "58ce1e81550a4af2e72c69a0a16b69960eb1fb42a814bd2bf066268c652dba00"
+  },
+  "Queen13_GPU_same10000": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "142011",
+      "1"
+    ],
+    "model_sha256": "90f6c1320a2279177d774c74223fc3651d0d199c41f85130daceaa195ccfbc64",
+    "npz_sha256": "c3482435010acc62624cdc6c0c54dbdfa530a718b6f43eb9b53013a32360407d"
+  },
+  "Queen13_GPU_same200": {
+    "source": "quality_fast.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "132211",
+      "1"
+    ],
+    "model_sha256": "90f6c1320a2279177d774c74223fc3651d0d199c41f85130daceaa195ccfbc64",
+    "npz_sha256": "1f9ff358c4f2042f689ec1ceddeef4a135cd911419f7d6319eef253610b05239"
+  },
+  "uf100_AMARA_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "d9b21f70c7e8b037f165cb7a7d3244fcc57d904f724e3634ec7bb20ca98733f6",
+    "npz_sha256": "479393fd6565b23f0bc25a42d636e54bdbc48e0b026620af328ba4c4cb6c7ab9"
+  },
+  "uf100_AMARA_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "d9b21f70c7e8b037f165cb7a7d3244fcc57d904f724e3634ec7bb20ca98733f6",
+    "npz_sha256": "9ca387178c4da327f4f75dbad4092f878bb0e41a5814d6f437fd17c8c75155ce"
+  },
+  "uf100_AMARA_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "d9b21f70c7e8b037f165cb7a7d3244fcc57d904f724e3634ec7bb20ca98733f6",
+    "npz_sha256": "4ff79e757fb1abc8dd16b264314ca91c1a7cbec13ef14ebdedd3b185a8e869b2"
+  },
+  "uf100_AMARA_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "0"
+    ],
+    "model_sha256": "d9b21f70c7e8b037f165cb7a7d3244fcc57d904f724e3634ec7bb20ca98733f6",
+    "npz_sha256": "d01db94920c3ab5be7737e54380092c28ebf7bad2f28dee337b0393dcdc3428d"
+  },
+  "uf100_AMARA_time_gpu10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "871311",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "d9b21f70c7e8b037f165cb7a7d3244fcc57d904f724e3634ec7bb20ca98733f6",
+    "npz_sha256": "35ba5b1c6d648a819d12eed491cb248e82e18cda38b13950329bb83ab5a8168c"
+  },
+  "uf100_GPU_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "2dd7f8a7fc235cf7ac2b17ed22e7196958f3b533b3eb3b9e32c2507eb04f1b88",
+    "npz_sha256": "812c39d902137bb3e58391cdc19d27bf4f09da2dd36a28a51ecd6c68382a92ee"
+  },
+  "uf100_GPU_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "2dd7f8a7fc235cf7ac2b17ed22e7196958f3b533b3eb3b9e32c2507eb04f1b88",
+    "npz_sha256": "ace5b4ceac6f910bd32bf481cccf2832c593b8b76c16813dce32cea301aef335"
+  },
+  "uf100_GPU_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "2dd7f8a7fc235cf7ac2b17ed22e7196958f3b533b3eb3b9e32c2507eb04f1b88",
+    "npz_sha256": "e44c778e5af9f30452d6359ef90ceaf63926f444d8bd4d96c10082e19e3c5b2e"
+  },
+  "uf100_GPU_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "0"
+    ],
+    "model_sha256": "2dd7f8a7fc235cf7ac2b17ed22e7196958f3b533b3eb3b9e32c2507eb04f1b88",
+    "npz_sha256": "613778c01c96279ecccf4e7c39de67ea2d956621256b827b6f6d17aaa4e5331e"
+  },
+  "uf250_AMARA_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "b799f1fe51f29a2d5b96a0f0783311be8ce6c911d5c6448a5dd4621d45190f1d",
+    "npz_sha256": "71e533d89fdd8a4bbf515d4d7ffe1274156eb44187dd62c8334dce491d4b4862"
+  },
+  "uf250_AMARA_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "b799f1fe51f29a2d5b96a0f0783311be8ce6c911d5c6448a5dd4621d45190f1d",
+    "npz_sha256": "99f2e750ea0dde789871ea70c3d991d9a1fc0146c4123bf2e0a49d821ca67984"
+  },
+  "uf250_AMARA_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "b799f1fe51f29a2d5b96a0f0783311be8ce6c911d5c6448a5dd4621d45190f1d",
+    "npz_sha256": "96506d27497118e1a8448d5fc75410456f09f63fdb88100cb6b9d8fa775f450c"
+  },
+  "uf250_AMARA_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "0"
+    ],
+    "model_sha256": "b799f1fe51f29a2d5b96a0f0783311be8ce6c911d5c6448a5dd4621d45190f1d",
+    "npz_sha256": "eb9b3ef05a96c17235cbaddd64510c970daa4546bb93dea14d1b67a810db5bdc"
+  },
+  "uf250_AMARA_time_gpu10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "AMARA",
+      "128",
+      "0",
+      "724668",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "b799f1fe51f29a2d5b96a0f0783311be8ce6c911d5c6448a5dd4621d45190f1d",
+    "npz_sha256": "8eb3383c82fa218cd4ba0cc6a6cde0c33e27b20a85c42b6446c53bf66cbc80d8"
+  },
+  "uf250_GPU_fixed": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "16",
+      "2048",
+      "16384",
+      "2.0",
+      "0",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "84c1aab301a78263eec214a0f9067d98dc3b44fa18695d8be5baa7d101585f88",
+    "npz_sha256": "9e868338c760ecb700ee16db89cc402adbcb3becb82e50b7dbe550158dd575c0"
+  },
+  "uf250_GPU_same1000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "1000",
+      "2.0",
+      "1",
+      "93011",
+      "0"
+    ],
+    "model_sha256": "84c1aab301a78263eec214a0f9067d98dc3b44fa18695d8be5baa7d101585f88",
+    "npz_sha256": "195c9ff319e5162f00ea34cd8267d3a9b5a61a7e15a20924a9da6d42b4ce8c23"
+  },
+  "uf250_GPU_same10000": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "10000",
+      "2.0",
+      "1",
+      "102011",
+      "0"
+    ],
+    "model_sha256": "84c1aab301a78263eec214a0f9067d98dc3b44fa18695d8be5baa7d101585f88",
+    "npz_sha256": "d5fca505bc7be834085a05cbacf6298ff542fce18cfd50f9d48890214a48b66f"
+  },
+  "uf250_GPU_same200": {
+    "source": "quality.cu",
+    "arguments": [
+      "GPU",
+      "128",
+      "0",
+      "200",
+      "2.0",
+      "1",
+      "92211",
+      "0"
+    ],
+    "model_sha256": "84c1aab301a78263eec214a0f9067d98dc3b44fa18695d8be5baa7d101585f88",
+    "npz_sha256": "c810b6a42de264fec46f7f5c68e3aecb244a5660732f437aaefdb23b04c29238"
+  }
+}

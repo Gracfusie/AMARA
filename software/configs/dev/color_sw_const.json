@@ -1,0 +1,32 @@
+{
+  "iterations": 100,
+  "burnin": 0,
+  "thin": 1,
+  "temperature": 0.2,
+  "backend": {
+    "device": "cpu",
+    "mode": "sequential"
+  },
+  "sampler_mode": "sw",
+  "float_param": {
+    "dtype": "float64"
+  },
+  "fix_param": {
+    "signed": true,
+    "int_bits": 3,
+    "frac_bits": 8
+  },
+  "gumbel_param": {
+    "u_width": 8,
+    "entry_count": 64,
+    "g_width": 12
+  },
+  "max_config": true,
+  "mfc_config": "./software/configs/mfc_hyperparams.json",
+  "init": "random",
+  "seed": 233,
+  "probability": false,
+  "verbose": true,
+  "stats": true,
+  "report_interval": 10
+}

@@ -1,0 +1,39 @@
+{
+  "iterations": 1000,
+  "burnin": 0,
+  "thin": 1,
+  "temperature": {
+    "type": "linear",
+    "initial_temp": 1.0,
+    "final_temp": 0.01,
+    "total_iterations": 700
+  },
+  "backend": {
+    "device": "gpu",
+    "mode": "chromatic"
+  },
+  "sampler": "gibbs",
+  "sampler_mode": "sw",
+  "float_param": {
+    "dtype": "float64"
+  },
+  "fix_param": {
+    "signed": true,
+    "int_bits": 7,
+    "frac_bits": 8
+  },
+  "gumbel_param": {
+    "u_width": 8,
+    "entry_count": 64,
+    "g_width": 16
+  },
+  "max_config": false,
+  "init": "random",
+  "seed": 233,
+  "probability": false,
+  "trajectory_output_dir": "software/out/sm",
+  "log_file": "out/sm/mrfsm.log",
+  "verbose": true,
+  "stats": true,
+  "report_interval": 50
+}

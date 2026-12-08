@@ -13,6 +13,7 @@
 
 module fetch_mem_c #(
     parameter LABEL_ADDR_WIDTH = 12,
+    parameter GLOBAL_ADDR_WIDTH = LABEL_ADDR_WIDTH,
     parameter LABEL_WIDTH = 8
 ) (
     input clk,
@@ -29,7 +30,7 @@ module fetch_mem_c #(
     // output logic instr_valid_outpipe,
     // output logic last_instr_outpipe,
     input logic en_in,
-    input logic [LABEL_ADDR_WIDTH:0] address_in,
+    input logic [GLOBAL_ADDR_WIDTH:0] address_in,
 
 `ifdef NEW_LMEM
     input logic [15:0] phase_in,
@@ -47,7 +48,7 @@ module fetch_mem_c #(
     output logic enread_label_outmem,
     output logic enread_global_label_outmem,
     output logic [LABEL_ADDR_WIDTH-1:0] read_laddr_outmem,
-    output logic [LABEL_ADDR_WIDTH-1:0] read_gaddr_outmem,
+    output logic [GLOBAL_ADDR_WIDTH-1:0] read_gaddr_outmem,
 
 `ifdef NEW_LMEM
     input logic unsigned [37:0] dllmem_inmem,
@@ -64,7 +65,14 @@ module fetch_mem_c #(
 // state_field denotes the cached owner's version, not a consumer round flag.
 logic waiting;
 logic needs_refresh, expected_version;
-logic [LABEL_ADDR_WIDTH-1:0] held_gid;
+logic [GLOBAL_ADDR_WIDTH-1:0] held_gid, replica_gid;
+generate
+    if (GLOBAL_ADDR_WIDTH > LABEL_ADDR_WIDTH) begin : gen_wide_gid
+        assign replica_gid = {address_in[GLOBAL_ADDR_WIDTH], dllmem_inmem[12:1]};
+    end else begin : gen_narrow_gid
+        assign replica_gid = dllmem_inmem[12:1];
+    end
+endgenerate
 assign expected_version=round_state_in ^ (phase_in>dllmem_inmem[28:13]);
 assign needs_refresh=en_in && access_valid_label_inmem && dllmem_inmem[29] &&
     (dllmem_inmem[0]!=expected_version);
@@ -72,7 +80,7 @@ assign fetch_notgrant_outctrl=en_in && (!access_valid_label_inmem || needs_refre
 assign enread_label_outmem=en_in; // Resume as soon as committed SRAM is fresh.
 assign read_laddr_outmem=address_in[LABEL_ADDR_WIDTH-1:0];
 assign enread_global_label_outmem=1'b0;
-assign read_gaddr_outmem=access_valid_label_inmem ? dllmem_inmem[12:1] : held_gid;
+assign read_gaddr_outmem=access_valid_label_inmem ? replica_gid : held_gid;
 // Only the shared block RX writer commits a multicast replica.
 assign enwrite_label_outmem=1'b0;
 assign write_laddr_outmem='0;
@@ -80,7 +88,7 @@ assign write_label_outmem='0;
 always_ff @(posedge clk or posedge rst) begin
     if (rst) begin waiting<=0; held_gid<='0; d_out<='0; end
     else begin
-        if (!waiting && needs_refresh) begin waiting<=1; held_gid<=dllmem_inmem[12:1]; end
+        if (!waiting && needs_refresh) begin waiting<=1; held_gid<=replica_gid; end
         else if (waiting && access_valid_label_inmem && !needs_refresh) waiting<=0;
         if (!stall && access_valid_label_inmem && !needs_refresh)
             d_out<=dllmem_inmem[37:30];
@@ -242,11 +250,11 @@ always_comb begin
     read_gaddr_outmem = 'h000;
 
     if (en_in) begin
-        if (address_in[LABEL_ADDR_WIDTH] == 1'b1) begin // Global
+        if (address_in[GLOBAL_ADDR_WIDTH] == 1'b1) begin // Global
             enread_global_label_outmem = 1'b1;
-            read_gaddr_outmem = address_in[LABEL_ADDR_WIDTH-1:0];
+            read_gaddr_outmem = address_in[GLOBAL_ADDR_WIDTH-1:0];
         end
-        else if (address_in[LABEL_ADDR_WIDTH] == 1'b0) begin // Local
+        else if (address_in[GLOBAL_ADDR_WIDTH] == 1'b0) begin // Local
             enread_label_outmem = 1'b1;
             read_laddr_outmem = address_in[LABEL_ADDR_WIDTH-1:0];
         end

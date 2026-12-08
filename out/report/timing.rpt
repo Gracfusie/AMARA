@@ -1,0 +1,1110 @@
+Warning: Timer is in zero interconnect delay mode. (TIM-177)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : GGG_top_B32_GLMEM_ADDR_W12_GLMEM_SUB_NUM16
+Version: R-2020.09-SP4
+Date   : Tue Dec  8 00:56:06 2026
+****************************************
+
+ z Timer is in zero interconnect delay mode.
+
+ # A fanout number of 1000 was used for high fanout net computations.
+
+Operating Conditions: tt_typical_max_0p75v_25c   Library: sch280pp57_cln05fb41001_base_ulvtll_tt_typical_max_0p75v_25c
+Wire Load Model Mode: top
+
+  Startpoint: inst_mc/gid_reg[56][6]
+              (rising edge-triggered flip-flop clocked by sysclk)
+  Endpoint: gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[4]
+            (rising edge-triggered flip-flop clocked by sysclk)
+  Path Group: sysclk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sysclk (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  inst_mc/gid_reg[56][6]/CK (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.00 #     0.00 r
+  inst_mc/gid_reg[56][6]/Q (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.02 z     0.02 r
+  inst_mc/U87235/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.03 r
+  inst_mc/U77054/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.04 r
+  inst_mc/U62943/Y (INV_X1N_AH280PP57TULLL)               0.03 z     0.07 f
+  inst_mc/U311534/Y (XOR2H_X1N_AH280PP57TULLL)            0.01 z     0.08 f
+  inst_mc/U311541/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.09 r
+  inst_mc/U22683/Y (OAI2222_X2N_AH280PP57TULLL)           0.02 z     0.11 f
+  inst_mc/U21268/Y (NOR4_X2N_AH280PP57TULLL)              0.01 z     0.12 r
+  inst_mc/U37425/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.13 r
+  inst_mc/U36037/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.15 r
+  inst_mc/U14247/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.17 r
+  inst_mc/U13207/Y (NAND2_X1TN_AH280PP57TULLL)            0.01 z     0.18 f
+  inst_mc/U327195/Y (NAND3_X1N_AH280PP57TULLL)            0.01 z     0.18 r
+  inst_mc/U371330/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.19 f
+  inst_mc/U371331/Y (NAND2_X1N_AH280PP57TULLL)            0.01 z     0.20 r
+  inst_mc/U23550/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.21 f
+  inst_mc/U371332/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.21 r
+  inst_mc/U23549/Y (AO21A1AI2_X2N_AH280PP57TULLL)         0.01 z     0.22 f
+  inst_mc/U371347/Y (OAI211_X1N_AH280PP57TULLL)           0.01 z     0.23 r
+  inst_mc/U10701/Y (OAI211_X1N_AH280PP57TULLL)            0.01 z     0.24 f
+  inst_mc/U13206/Y (OAI21_X2N_AH280PP57TULLL)             0.01 z     0.25 r
+  inst_mc/U14249/Y (NAND2XB_X2N_AH280PP57TULLL)           0.01 z     0.25 f
+  inst_mc/U10170/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.26 r
+  inst_mc/U17748/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.27 r
+  inst_mc/U373293/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.28 f
+  inst_mc/U24016/Y (NAND2_X2N_AH280PP57TULLL)             0.01 z     0.29 r
+  inst_mc/U24015/Y (AND2_X2N_AH280PP57TULLL)              0.01 z     0.31 r
+  inst_mc/U18254/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.32 r
+  inst_mc/U18334/Y (NOR4_X1N_AH280PP57TULLL)              0.01 z     0.32 f
+  inst_mc/U13205/Y (NAND3_X2N_AH280PP57TULLL)             0.00 z     0.33 r
+  inst_mc/U30881/Y (NOR4_X2N_AH280PP57TULLL)              0.00 z     0.33 f
+  inst_mc/U24616/Y (NAND4BB_X2N_AH280PP57TULLL)           0.01 z     0.34 r
+  inst_mc/owner_ready[9] (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/global_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/U117/Y (OA1B2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.36 r
+  gen_block[2].inst_sort/local_req_out[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/llmem_wrback_req_ic[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/write_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.37 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U6/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/y[0] (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.39 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U9/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U8/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.41 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.42 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U24/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.43 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U23/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/U38/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.04 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_in[0][0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U4/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.50 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/write_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/U243/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 r
+  gen_block[2].inst_cu/U238/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/lookup_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.52 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U4/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/y[2] (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.54 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.55 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U10/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.56 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U9/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.57 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U5/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.58 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U33/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.59 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U32/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_in[2][0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U3/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.62 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/lookup_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/U260/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.64 f
+  gen_block[2].inst_cu/U259/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.64 r
+  gen_block[2].inst_cu/llmem_wrback_grant_oc[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/local_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/U116/Y (AND2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.66 r
+  gen_block[2].inst_sort/sort_ready_hso[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/sort_ready_hsi[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sort_ready_hsi[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U213/Y (OR3_X1N_AH280PP57TULLL)
+                                                          0.03 z     0.69 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U215/Y (NAND3_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.70 f
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U116/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sampler_ready_hso[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_su/ready_hso[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/hs_ready_i[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/hs_ready_ic (variable_unit_SINGLE_UNIT_NUM2_DATA_MEM_ADDR_WIDTH13_DATA_MEM_DATA_WIDTH16_LABEL_MEM_ADDR_WIDTH12_LABEL_MEM_DATA_WIDTH8_GLOBAL_LABEL_MEM_ADDR_WIDTH12_GLOBAL_LABEL_MEM_DATA_WIDTH8_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/hs_ready (ctrl_pipeline_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U168/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U62/Y (AOI31_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.73 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U61/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.74 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U4/Y (BUF_X3N_AH280PP57TULLL)
+                                                          0.02 z     0.76 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U8/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.06 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/stall_out (ctrl_pipeline_3)
+                                                          0.00 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/U4/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.05 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/stall (energy_buffer_c_LOCAL_VID_WIDTH12_LABEL_WIDTH8_3)
+                                                          0.00 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U23/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.89 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U22/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.90 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U4/Y (NAND2_X2N_AH280PP57TULLL)
+                                                          0.01 z     0.91 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U38/Y (OAI21_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.93 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U36/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.95 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U21/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.97 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U16/Y (AO22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.98 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[4]/D (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.98 r
+  data arrival time                                                  0.98
+
+  clock sysclk (rise edge)                                1.00       1.00
+  clock network delay (ideal)                             0.00       1.00
+  clock uncertainty                                      -0.20       0.80
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[4]/CK (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00       0.80 r
+  library setup time                                     -0.01       0.79
+  data required time                                                 0.79
+  --------------------------------------------------------------------------
+  data required time                                                 0.79
+  data arrival time                                                 -0.98
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.19
+
+
+  Startpoint: inst_mc/gid_reg[56][6]
+              (rising edge-triggered flip-flop clocked by sysclk)
+  Endpoint: gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[3]
+            (rising edge-triggered flip-flop clocked by sysclk)
+  Path Group: sysclk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sysclk (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  inst_mc/gid_reg[56][6]/CK (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.00 #     0.00 r
+  inst_mc/gid_reg[56][6]/Q (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.02 z     0.02 r
+  inst_mc/U87235/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.03 r
+  inst_mc/U77054/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.04 r
+  inst_mc/U62943/Y (INV_X1N_AH280PP57TULLL)               0.03 z     0.07 f
+  inst_mc/U311534/Y (XOR2H_X1N_AH280PP57TULLL)            0.01 z     0.08 f
+  inst_mc/U311541/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.09 r
+  inst_mc/U22683/Y (OAI2222_X2N_AH280PP57TULLL)           0.02 z     0.11 f
+  inst_mc/U21268/Y (NOR4_X2N_AH280PP57TULLL)              0.01 z     0.12 r
+  inst_mc/U37425/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.13 r
+  inst_mc/U36037/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.15 r
+  inst_mc/U14247/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.17 r
+  inst_mc/U13207/Y (NAND2_X1TN_AH280PP57TULLL)            0.01 z     0.18 f
+  inst_mc/U327195/Y (NAND3_X1N_AH280PP57TULLL)            0.01 z     0.18 r
+  inst_mc/U371330/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.19 f
+  inst_mc/U371331/Y (NAND2_X1N_AH280PP57TULLL)            0.01 z     0.20 r
+  inst_mc/U23550/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.21 f
+  inst_mc/U371332/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.21 r
+  inst_mc/U23549/Y (AO21A1AI2_X2N_AH280PP57TULLL)         0.01 z     0.22 f
+  inst_mc/U371347/Y (OAI211_X1N_AH280PP57TULLL)           0.01 z     0.23 r
+  inst_mc/U10701/Y (OAI211_X1N_AH280PP57TULLL)            0.01 z     0.24 f
+  inst_mc/U13206/Y (OAI21_X2N_AH280PP57TULLL)             0.01 z     0.25 r
+  inst_mc/U14249/Y (NAND2XB_X2N_AH280PP57TULLL)           0.01 z     0.25 f
+  inst_mc/U10170/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.26 r
+  inst_mc/U17748/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.27 r
+  inst_mc/U373293/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.28 f
+  inst_mc/U24016/Y (NAND2_X2N_AH280PP57TULLL)             0.01 z     0.29 r
+  inst_mc/U24015/Y (AND2_X2N_AH280PP57TULLL)              0.01 z     0.31 r
+  inst_mc/U18254/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.32 r
+  inst_mc/U18334/Y (NOR4_X1N_AH280PP57TULLL)              0.01 z     0.32 f
+  inst_mc/U13205/Y (NAND3_X2N_AH280PP57TULLL)             0.00 z     0.33 r
+  inst_mc/U30881/Y (NOR4_X2N_AH280PP57TULLL)              0.00 z     0.33 f
+  inst_mc/U24616/Y (NAND4BB_X2N_AH280PP57TULLL)           0.01 z     0.34 r
+  inst_mc/owner_ready[9] (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/global_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/U117/Y (OA1B2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.36 r
+  gen_block[2].inst_sort/local_req_out[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/llmem_wrback_req_ic[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/write_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.37 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U6/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/y[0] (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.39 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U9/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U8/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.41 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.42 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U24/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.43 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U23/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/U38/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.04 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_in[0][0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U4/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.50 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/write_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/U243/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 r
+  gen_block[2].inst_cu/U238/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/lookup_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.52 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U4/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/y[2] (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.54 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.55 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U10/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.56 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U9/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.57 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U5/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.58 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U33/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.59 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U32/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_in[2][0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U3/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.62 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/lookup_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/U260/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.64 f
+  gen_block[2].inst_cu/U259/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.64 r
+  gen_block[2].inst_cu/llmem_wrback_grant_oc[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/local_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/U116/Y (AND2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.66 r
+  gen_block[2].inst_sort/sort_ready_hso[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/sort_ready_hsi[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sort_ready_hsi[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U213/Y (OR3_X1N_AH280PP57TULLL)
+                                                          0.03 z     0.69 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U215/Y (NAND3_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.70 f
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U116/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sampler_ready_hso[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_su/ready_hso[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/hs_ready_i[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/hs_ready_ic (variable_unit_SINGLE_UNIT_NUM2_DATA_MEM_ADDR_WIDTH13_DATA_MEM_DATA_WIDTH16_LABEL_MEM_ADDR_WIDTH12_LABEL_MEM_DATA_WIDTH8_GLOBAL_LABEL_MEM_ADDR_WIDTH12_GLOBAL_LABEL_MEM_DATA_WIDTH8_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/hs_ready (ctrl_pipeline_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U168/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U62/Y (AOI31_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.73 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U61/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.74 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U4/Y (BUF_X3N_AH280PP57TULLL)
+                                                          0.02 z     0.76 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U8/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.06 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/stall_out (ctrl_pipeline_3)
+                                                          0.00 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/U4/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.05 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/stall (energy_buffer_c_LOCAL_VID_WIDTH12_LABEL_WIDTH8_3)
+                                                          0.00 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U23/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.89 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U22/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.90 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U4/Y (NAND2_X2N_AH280PP57TULLL)
+                                                          0.01 z     0.91 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U38/Y (OAI21_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.93 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U36/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.95 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U21/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.97 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U17/Y (AO22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.98 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[3]/D (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.98 r
+  data arrival time                                                  0.98
+
+  clock sysclk (rise edge)                                1.00       1.00
+  clock network delay (ideal)                             0.00       1.00
+  clock uncertainty                                      -0.20       0.80
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[3]/CK (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00       0.80 r
+  library setup time                                     -0.01       0.79
+  data required time                                                 0.79
+  --------------------------------------------------------------------------
+  data required time                                                 0.79
+  data arrival time                                                 -0.98
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.19
+
+
+  Startpoint: inst_mc/gid_reg[56][6]
+              (rising edge-triggered flip-flop clocked by sysclk)
+  Endpoint: gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[2]
+            (rising edge-triggered flip-flop clocked by sysclk)
+  Path Group: sysclk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sysclk (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  inst_mc/gid_reg[56][6]/CK (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.00 #     0.00 r
+  inst_mc/gid_reg[56][6]/Q (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.02 z     0.02 r
+  inst_mc/U87235/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.03 r
+  inst_mc/U77054/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.04 r
+  inst_mc/U62943/Y (INV_X1N_AH280PP57TULLL)               0.03 z     0.07 f
+  inst_mc/U311534/Y (XOR2H_X1N_AH280PP57TULLL)            0.01 z     0.08 f
+  inst_mc/U311541/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.09 r
+  inst_mc/U22683/Y (OAI2222_X2N_AH280PP57TULLL)           0.02 z     0.11 f
+  inst_mc/U21268/Y (NOR4_X2N_AH280PP57TULLL)              0.01 z     0.12 r
+  inst_mc/U37425/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.13 r
+  inst_mc/U36037/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.15 r
+  inst_mc/U14247/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.17 r
+  inst_mc/U13207/Y (NAND2_X1TN_AH280PP57TULLL)            0.01 z     0.18 f
+  inst_mc/U327195/Y (NAND3_X1N_AH280PP57TULLL)            0.01 z     0.18 r
+  inst_mc/U371330/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.19 f
+  inst_mc/U371331/Y (NAND2_X1N_AH280PP57TULLL)            0.01 z     0.20 r
+  inst_mc/U23550/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.21 f
+  inst_mc/U371332/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.21 r
+  inst_mc/U23549/Y (AO21A1AI2_X2N_AH280PP57TULLL)         0.01 z     0.22 f
+  inst_mc/U371347/Y (OAI211_X1N_AH280PP57TULLL)           0.01 z     0.23 r
+  inst_mc/U10701/Y (OAI211_X1N_AH280PP57TULLL)            0.01 z     0.24 f
+  inst_mc/U13206/Y (OAI21_X2N_AH280PP57TULLL)             0.01 z     0.25 r
+  inst_mc/U14249/Y (NAND2XB_X2N_AH280PP57TULLL)           0.01 z     0.25 f
+  inst_mc/U10170/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.26 r
+  inst_mc/U17748/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.27 r
+  inst_mc/U373293/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.28 f
+  inst_mc/U24016/Y (NAND2_X2N_AH280PP57TULLL)             0.01 z     0.29 r
+  inst_mc/U24015/Y (AND2_X2N_AH280PP57TULLL)              0.01 z     0.31 r
+  inst_mc/U18254/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.32 r
+  inst_mc/U18334/Y (NOR4_X1N_AH280PP57TULLL)              0.01 z     0.32 f
+  inst_mc/U13205/Y (NAND3_X2N_AH280PP57TULLL)             0.00 z     0.33 r
+  inst_mc/U30881/Y (NOR4_X2N_AH280PP57TULLL)              0.00 z     0.33 f
+  inst_mc/U24616/Y (NAND4BB_X2N_AH280PP57TULLL)           0.01 z     0.34 r
+  inst_mc/owner_ready[9] (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/global_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/U117/Y (OA1B2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.36 r
+  gen_block[2].inst_sort/local_req_out[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/llmem_wrback_req_ic[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/write_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.37 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U6/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/y[0] (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.39 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U9/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U8/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.41 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.42 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U24/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.43 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U23/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/U38/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.04 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_in[0][0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U4/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.50 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/write_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/U243/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 r
+  gen_block[2].inst_cu/U238/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/lookup_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.52 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U4/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/y[2] (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.54 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.55 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U10/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.56 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U9/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.57 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U5/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.58 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U33/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.59 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U32/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_in[2][0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U3/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.62 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/lookup_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/U260/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.64 f
+  gen_block[2].inst_cu/U259/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.64 r
+  gen_block[2].inst_cu/llmem_wrback_grant_oc[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/local_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/U116/Y (AND2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.66 r
+  gen_block[2].inst_sort/sort_ready_hso[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/sort_ready_hsi[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sort_ready_hsi[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U213/Y (OR3_X1N_AH280PP57TULLL)
+                                                          0.03 z     0.69 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U215/Y (NAND3_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.70 f
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U116/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sampler_ready_hso[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_su/ready_hso[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/hs_ready_i[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/hs_ready_ic (variable_unit_SINGLE_UNIT_NUM2_DATA_MEM_ADDR_WIDTH13_DATA_MEM_DATA_WIDTH16_LABEL_MEM_ADDR_WIDTH12_LABEL_MEM_DATA_WIDTH8_GLOBAL_LABEL_MEM_ADDR_WIDTH12_GLOBAL_LABEL_MEM_DATA_WIDTH8_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/hs_ready (ctrl_pipeline_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U168/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U62/Y (AOI31_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.73 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U61/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.74 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U4/Y (BUF_X3N_AH280PP57TULLL)
+                                                          0.02 z     0.76 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U8/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.06 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/stall_out (ctrl_pipeline_3)
+                                                          0.00 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/U4/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.05 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/stall (energy_buffer_c_LOCAL_VID_WIDTH12_LABEL_WIDTH8_3)
+                                                          0.00 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U23/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.89 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U22/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.90 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U4/Y (NAND2_X2N_AH280PP57TULLL)
+                                                          0.01 z     0.91 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U38/Y (OAI21_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.93 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U36/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.95 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U21/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.97 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U18/Y (AO22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.98 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[2]/D (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.98 r
+  data arrival time                                                  0.98
+
+  clock sysclk (rise edge)                                1.00       1.00
+  clock network delay (ideal)                             0.00       1.00
+  clock uncertainty                                      -0.20       0.80
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[2]/CK (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00       0.80 r
+  library setup time                                     -0.01       0.79
+  data required time                                                 0.79
+  --------------------------------------------------------------------------
+  data required time                                                 0.79
+  data arrival time                                                 -0.98
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.19
+
+
+  Startpoint: inst_mc/gid_reg[56][6]
+              (rising edge-triggered flip-flop clocked by sysclk)
+  Endpoint: gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[1]
+            (rising edge-triggered flip-flop clocked by sysclk)
+  Path Group: sysclk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sysclk (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  inst_mc/gid_reg[56][6]/CK (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.00 #     0.00 r
+  inst_mc/gid_reg[56][6]/Q (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.02 z     0.02 r
+  inst_mc/U87235/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.03 r
+  inst_mc/U77054/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.04 r
+  inst_mc/U62943/Y (INV_X1N_AH280PP57TULLL)               0.03 z     0.07 f
+  inst_mc/U311534/Y (XOR2H_X1N_AH280PP57TULLL)            0.01 z     0.08 f
+  inst_mc/U311541/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.09 r
+  inst_mc/U22683/Y (OAI2222_X2N_AH280PP57TULLL)           0.02 z     0.11 f
+  inst_mc/U21268/Y (NOR4_X2N_AH280PP57TULLL)              0.01 z     0.12 r
+  inst_mc/U37425/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.13 r
+  inst_mc/U36037/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.15 r
+  inst_mc/U14247/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.17 r
+  inst_mc/U13207/Y (NAND2_X1TN_AH280PP57TULLL)            0.01 z     0.18 f
+  inst_mc/U327195/Y (NAND3_X1N_AH280PP57TULLL)            0.01 z     0.18 r
+  inst_mc/U371330/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.19 f
+  inst_mc/U371331/Y (NAND2_X1N_AH280PP57TULLL)            0.01 z     0.20 r
+  inst_mc/U23550/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.21 f
+  inst_mc/U371332/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.21 r
+  inst_mc/U23549/Y (AO21A1AI2_X2N_AH280PP57TULLL)         0.01 z     0.22 f
+  inst_mc/U371347/Y (OAI211_X1N_AH280PP57TULLL)           0.01 z     0.23 r
+  inst_mc/U10701/Y (OAI211_X1N_AH280PP57TULLL)            0.01 z     0.24 f
+  inst_mc/U13206/Y (OAI21_X2N_AH280PP57TULLL)             0.01 z     0.25 r
+  inst_mc/U14249/Y (NAND2XB_X2N_AH280PP57TULLL)           0.01 z     0.25 f
+  inst_mc/U10170/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.26 r
+  inst_mc/U17748/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.27 r
+  inst_mc/U373293/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.28 f
+  inst_mc/U24016/Y (NAND2_X2N_AH280PP57TULLL)             0.01 z     0.29 r
+  inst_mc/U24015/Y (AND2_X2N_AH280PP57TULLL)              0.01 z     0.31 r
+  inst_mc/U18254/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.32 r
+  inst_mc/U18334/Y (NOR4_X1N_AH280PP57TULLL)              0.01 z     0.32 f
+  inst_mc/U13205/Y (NAND3_X2N_AH280PP57TULLL)             0.00 z     0.33 r
+  inst_mc/U30881/Y (NOR4_X2N_AH280PP57TULLL)              0.00 z     0.33 f
+  inst_mc/U24616/Y (NAND4BB_X2N_AH280PP57TULLL)           0.01 z     0.34 r
+  inst_mc/owner_ready[9] (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/global_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/U117/Y (OA1B2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.36 r
+  gen_block[2].inst_sort/local_req_out[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/llmem_wrback_req_ic[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/write_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.37 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U6/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/y[0] (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.39 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U9/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U8/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.41 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.42 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U24/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.43 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U23/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/U38/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.04 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_in[0][0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U4/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.50 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/write_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/U243/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 r
+  gen_block[2].inst_cu/U238/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/lookup_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.52 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U4/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/y[2] (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.54 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.55 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U10/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.56 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U9/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.57 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U5/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.58 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U33/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.59 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U32/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_in[2][0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U3/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.62 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/lookup_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/U260/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.64 f
+  gen_block[2].inst_cu/U259/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.64 r
+  gen_block[2].inst_cu/llmem_wrback_grant_oc[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/local_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/U116/Y (AND2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.66 r
+  gen_block[2].inst_sort/sort_ready_hso[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/sort_ready_hsi[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sort_ready_hsi[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U213/Y (OR3_X1N_AH280PP57TULLL)
+                                                          0.03 z     0.69 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U215/Y (NAND3_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.70 f
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U116/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sampler_ready_hso[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_su/ready_hso[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/hs_ready_i[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/hs_ready_ic (variable_unit_SINGLE_UNIT_NUM2_DATA_MEM_ADDR_WIDTH13_DATA_MEM_DATA_WIDTH16_LABEL_MEM_ADDR_WIDTH12_LABEL_MEM_DATA_WIDTH8_GLOBAL_LABEL_MEM_ADDR_WIDTH12_GLOBAL_LABEL_MEM_DATA_WIDTH8_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/hs_ready (ctrl_pipeline_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U168/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U62/Y (AOI31_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.73 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U61/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.74 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U4/Y (BUF_X3N_AH280PP57TULLL)
+                                                          0.02 z     0.76 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U8/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.06 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/stall_out (ctrl_pipeline_3)
+                                                          0.00 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/U4/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.05 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/stall (energy_buffer_c_LOCAL_VID_WIDTH12_LABEL_WIDTH8_3)
+                                                          0.00 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U23/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.89 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U22/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.90 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U4/Y (NAND2_X2N_AH280PP57TULLL)
+                                                          0.01 z     0.91 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U38/Y (OAI21_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.93 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U36/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.95 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U21/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.97 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U19/Y (AO22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.98 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[1]/D (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.98 r
+  data arrival time                                                  0.98
+
+  clock sysclk (rise edge)                                1.00       1.00
+  clock network delay (ideal)                             0.00       1.00
+  clock uncertainty                                      -0.20       0.80
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[1]/CK (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00       0.80 r
+  library setup time                                     -0.01       0.79
+  data required time                                                 0.79
+  --------------------------------------------------------------------------
+  data required time                                                 0.79
+  data arrival time                                                 -0.98
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.19
+
+
+  Startpoint: inst_mc/gid_reg[56][6]
+              (rising edge-triggered flip-flop clocked by sysclk)
+  Endpoint: gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[0]
+            (rising edge-triggered flip-flop clocked by sysclk)
+  Path Group: sysclk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock sysclk (rise edge)                                0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  inst_mc/gid_reg[56][6]/CK (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.00 #     0.00 r
+  inst_mc/gid_reg[56][6]/Q (DFFRPQA_X2N_AH280PP57TULLL)
+                                                          0.02 z     0.02 r
+  inst_mc/U87235/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.03 r
+  inst_mc/U77054/Y (BUF_X1N_AH280PP57TULLL)               0.01 z     0.04 r
+  inst_mc/U62943/Y (INV_X1N_AH280PP57TULLL)               0.03 z     0.07 f
+  inst_mc/U311534/Y (XOR2H_X1N_AH280PP57TULLL)            0.01 z     0.08 f
+  inst_mc/U311541/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.09 r
+  inst_mc/U22683/Y (OAI2222_X2N_AH280PP57TULLL)           0.02 z     0.11 f
+  inst_mc/U21268/Y (NOR4_X2N_AH280PP57TULLL)              0.01 z     0.12 r
+  inst_mc/U37425/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.13 r
+  inst_mc/U36037/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.15 r
+  inst_mc/U14247/Y (AND3_X2N_AH280PP57TULLL)              0.02 z     0.17 r
+  inst_mc/U13207/Y (NAND2_X1TN_AH280PP57TULLL)            0.01 z     0.18 f
+  inst_mc/U327195/Y (NAND3_X1N_AH280PP57TULLL)            0.01 z     0.18 r
+  inst_mc/U371330/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.19 f
+  inst_mc/U371331/Y (NAND2_X1N_AH280PP57TULLL)            0.01 z     0.20 r
+  inst_mc/U23550/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.21 f
+  inst_mc/U371332/Y (INV_X1N_AH280PP57TULLL)              0.01 z     0.21 r
+  inst_mc/U23549/Y (AO21A1AI2_X2N_AH280PP57TULLL)         0.01 z     0.22 f
+  inst_mc/U371347/Y (OAI211_X1N_AH280PP57TULLL)           0.01 z     0.23 r
+  inst_mc/U10701/Y (OAI211_X1N_AH280PP57TULLL)            0.01 z     0.24 f
+  inst_mc/U13206/Y (OAI21_X2N_AH280PP57TULLL)             0.01 z     0.25 r
+  inst_mc/U14249/Y (NAND2XB_X2N_AH280PP57TULLL)           0.01 z     0.25 f
+  inst_mc/U10170/Y (NAND4_X2N_AH280PP57TULLL)             0.01 z     0.26 r
+  inst_mc/U17748/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.27 r
+  inst_mc/U373293/Y (NAND4_X1N_AH280PP57TULLL)            0.01 z     0.28 f
+  inst_mc/U24016/Y (NAND2_X2N_AH280PP57TULLL)             0.01 z     0.29 r
+  inst_mc/U24015/Y (AND2_X2N_AH280PP57TULLL)              0.01 z     0.31 r
+  inst_mc/U18254/Y (AND2_X1N_AH280PP57TULLL)              0.01 z     0.32 r
+  inst_mc/U18334/Y (NOR4_X1N_AH280PP57TULLL)              0.01 z     0.32 f
+  inst_mc/U13205/Y (NAND3_X2N_AH280PP57TULLL)             0.00 z     0.33 r
+  inst_mc/U30881/Y (NOR4_X2N_AH280PP57TULLL)              0.00 z     0.33 f
+  inst_mc/U24616/Y (NAND4BB_X2N_AH280PP57TULLL)           0.01 z     0.34 r
+  inst_mc/owner_ready[9] (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/global_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.34 r
+  gen_block[2].inst_sort/U117/Y (OA1B2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.36 r
+  gen_block[2].inst_sort/local_req_out[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/llmem_wrback_req_ic[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/write_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.36 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.37 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/U6/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_request_decoder[1].inst_de/y[0] (binary_decoder_ADDR_WIDTH2_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.38 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.39 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U9/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.40 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U8/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.41 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.42 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U24/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.43 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/U23/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_arbiter[0].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_4)
+                                                          0.00 z     0.44 f
+  gen_block[2].inst_cu/inst_label_mem/U38/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.04 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_in[0][0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.48 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U4/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.50 r
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/gen_write_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_4)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/inst_label_mem/write_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.51 f
+  gen_block[2].inst_cu/U243/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.51 r
+  gen_block[2].inst_cu/U238/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/lookup_request[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/en (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.52 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U2/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.52 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/U4/Y (NOR3_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_request_decoder[1].inst_de/y[2] (binary_decoder_ADDR_WIDTH2_9)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/request[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.53 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U21/Y (AOI21B_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.54 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U28/Y (AO1B2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.55 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U10/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.56 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U9/Y (OAI211_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.57 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U5/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.58 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U33/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.59 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/U32/Y (NOR2B_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_arbiter[2].inst_arbiter/grant[1] (round_robin_arbiter_NUM_REQ5_10)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_in[2][0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.61 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U3/Y (AOI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.62 f
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/U5/Y (OAI22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/gen_lookup_grant_mux[1].inst_mux/data_out[0] (mux_WIDTH1_SEL_WIDTH2_9)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/inst_label_mem/lookup_grant[1] (llmem_crossbar_SUB_MEM_NUM4_CONSUMER_NUM5_DTT_GLMEM_ADDR_WIDTH12_TOTAL_MEM_ADDR_WIDTH12_LABEL_WIDTH38)
+                                                          0.00 z     0.63 r
+  gen_block[2].inst_cu/U260/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.64 f
+  gen_block[2].inst_cu/U259/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.64 r
+  gen_block[2].inst_cu/llmem_wrback_grant_oc[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/local_grant_in[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.64 r
+  gen_block[2].inst_sort/U116/Y (AND2_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.66 r
+  gen_block[2].inst_sort/sort_ready_hso[1] (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/sort_ready_hsi[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sort_ready_hsi[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.66 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U213/Y (OR3_X1N_AH280PP57TULLL)
+                                                          0.03 z     0.69 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U215/Y (NAND3_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.70 f
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/U116/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 r
+  gen_block[2].inst_su/inst_sampler_ctrl_pipe/sampler_ready_hso[1] (sampler_ctrl_pipe_U4)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_su/ready_hso[1] (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/hs_ready_i[1][0] (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/hs_ready_ic (variable_unit_SINGLE_UNIT_NUM2_DATA_MEM_ADDR_WIDTH13_DATA_MEM_DATA_WIDTH16_LABEL_MEM_ADDR_WIDTH12_LABEL_MEM_DATA_WIDTH8_GLOBAL_LABEL_MEM_ADDR_WIDTH12_GLOBAL_LABEL_MEM_DATA_WIDTH8_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/hs_ready (ctrl_pipeline_3)
+                                                          0.00 z     0.72 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U168/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.72 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U62/Y (AOI31_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.73 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U61/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.74 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U4/Y (BUF_X3N_AH280PP57TULLL)
+                                                          0.02 z     0.76 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/U8/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.06 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_ctrl_pipeline/stall_out (ctrl_pipeline_3)
+                                                          0.00 z     0.82 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/U4/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.05 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/stall (energy_buffer_c_LOCAL_VID_WIDTH12_LABEL_WIDTH8_3)
+                                                          0.00 z     0.87 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U23/Y (BUF_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.89 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U22/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.90 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U4/Y (NAND2_X2N_AH280PP57TULLL)
+                                                          0.01 z     0.91 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U38/Y (OAI21_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.93 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U36/Y (INV_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.95 f
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U21/Y (NOR2_X1N_AH280PP57TULLL)
+                                                          0.02 z     0.97 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/U20/Y (AO22_X1N_AH280PP57TULLL)
+                                                          0.01 z     0.98 r
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[0]/D (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00 z     0.98 r
+  data arrival time                                                  0.98
+
+  clock sysclk (rise edge)                                1.00       1.00
+  clock network delay (ideal)                             0.00       1.00
+  clock uncertainty                                      -0.20       0.80
+  gen_block[2].inst_cu/gen_variable_unit[1].energy_pair/inst_buf_c/batch_counter_reg[0]/CK (DFFRPQA_X1N_AH280PP57TULLL)
+                                                          0.00       0.80 r
+  library setup time                                     -0.01       0.79
+  data required time                                                 0.79
+  --------------------------------------------------------------------------
+  data required time                                                 0.79
+  data arrival time                                                 -0.98
+  --------------------------------------------------------------------------
+  slack (VIOLATED)                                                  -0.19
+
+
+1

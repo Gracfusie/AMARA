@@ -1,0 +1,20 @@
+{
+  "reason": "Original Queen13 zero/1/5/10-conflict targets are nearly all zero even at 10000 sweeps. Add pilot-best and pilot-best+5 targets, retaining zero and10, with new evaluation seeds.",
+  "case": "Queen13",
+  "pilot_best": 15,
+  "targets": [
+    20,
+    15,
+    10,
+    5,
+    1,
+    0
+  ],
+  "basis": "15 is the best conflict count of the original independent 16+16 restart pilot; 20=pilot best+5;10 and0 retained strict targets. New seed family confirms the amended targets.",
+  "seed_base": 132011,
+  "same_sweep_seed": "132011 + sweep_budget",
+  "matched_time_seed": 142011,
+  "restarts": 128,
+  "original_results_preserved": true,
+  "selected_before_confirmation_execution": true
+}

@@ -1,0 +1,12 @@
+workload,previous_variant,repaired_variant,previous_cycles,repaired_cycles,cycle_delta,throughput_change_percent,strict_pass,result_key
+G6,fast_selective,fast_selective,1925.0,1925.0,0.0,0.0,True,g6_fast_selective
+G22,fast_selective,fast_selective,1270.8,1270.8,0.0,0.0,True,g22_fast_selective
+G49,push_stream,push_stream,194.8,194.8,0.0,0.0,True,g49_push_stream
+Queen13,historical_metis,legacy,6803.6,6803.6,0.0,0.0,True,legacy_queen
+uf100,historical_metis,legacy,921.1,921.1,0.0,0.0,True,legacy_uf100
+uf250,historical_metis,legacy,1269.8,1269.8,0.0,0.0,True,legacy_uf250
+Pegasus,push_stream,push_stream,554.9,554.9,0.0,0.0,True,pegasus_push_stream
+Zephyr,push_stream,push_stream,1028.1,1028.1,0.0,0.0,True,zephyr_push_stream
+Alarm,historical_metis,legacy,186.1,186.1,0.0,0.0,True,legacy_alarm
+Water,historical_metis,legacy,340.2,340.2,0.0,0.0,True,legacy_water
+Andes,historical_metis,legacy,315.1,315.1,0.0,0.0,True,legacy_andes

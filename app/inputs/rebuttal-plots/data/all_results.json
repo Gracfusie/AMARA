@@ -1,0 +1,3992 @@
+[
+  {
+    "case": "g6",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 4,
+    "phases": 17,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 5230.1,
+    "steady_cycles_per_sweep": 5230.0,
+    "instruction_mapping_sha256": "d6233877cce5aa50e7da9128f78a0a4af67c4fa8bb0fb84adb03c05a9f17d588",
+    "shared_variables": 800,
+    "remote_replicas": 2400,
+    "multicast_counters": {
+      "publications": 8000,
+      "deliveries": 24000,
+      "commits": 24000,
+      "record_full_wait": 0,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 52299,
+        "phase_tail": 350,
+        "rx_write_wait_wall_cycles": 699,
+        "owner_publish_wait_wall_cycles": 100
+      },
+      "controller": {
+        "publish_events": 8000,
+        "publish_latency_sum": 8000,
+        "publish_latency_max": 1,
+        "publish_blocked": 0,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 24000,
+        "grant_commit_sum": 56875,
+        "grant_commit_max": 9,
+        "queue_commit_sum": 25733,
+        "queue_commit_max": 3
+      },
+      "eu_totals": {
+        "cycles": 836784,
+        "fetch": 124622,
+        "su": 0,
+        "local_conflict": 124622,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 16,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 8000,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 22347
+        },
+        {
+          "bin": 2,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 18001,
+          "queue_commit": 1573
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4176,
+          "queue_commit": 80
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1161,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 441,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 111,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 60,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 40,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 10,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p4_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "8218e8fe232a5db49d86b9fca2f88825c3e7f05b59e630af8b826a573c61207a",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p4_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "b666f6636299e2d63a5a9c68973060562be9ceaea88e762ce27a0648dd9906d2",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g6_p4_metis_multicast/label_init.tmp",
+        "label_init_sha256": "f72a90ab91f65965486072b2ed4bcbaa57cbdb614de8a9fd11d2a89390989a83",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 10461,
+        "last_sweep": 10,
+        "last_cycle": 52301,
+        "steady_cycles_per_sweep": 5230.0
+      },
+      "throughput_msps": 152.96367112810708,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 8000,
+        "energy_pop": 8000,
+        "energy_pending": 0,
+        "sample_push": 8000,
+        "sample_pop": 8000,
+        "sample_pending": 0,
+        "label_local_record": 8000,
+        "label_global_record": 8000,
+        "label_phase_checks": 170,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 8000,
+        "expected_minimum_updates": 8000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 383520,
+          "average_wait_cycles": 0.324943,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 800,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 240240,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g6_p4_metis_push_stream_s4"
+  },
+  {
+    "case": "g6",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 8,
+    "phases": 17,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 3110.1,
+    "steady_cycles_per_sweep": 3110.0,
+    "instruction_mapping_sha256": "7ef587b9a542c6cc306d574d247e3d7605f5febe8913d4d3c7b34e0f78b5132e",
+    "shared_variables": 800,
+    "remote_replicas": 5582,
+    "multicast_counters": {
+      "publications": 8000,
+      "deliveries": 55820,
+      "commits": 55820,
+      "record_full_wait": 0,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 31099,
+        "phase_tail": 400,
+        "rx_write_wait_wall_cycles": 1142,
+        "owner_publish_wait_wall_cycles": 230
+      },
+      "controller": {
+        "publish_events": 8000,
+        "publish_latency_sum": 8000,
+        "publish_latency_max": 1,
+        "publish_blocked": 0,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 55820,
+        "grant_commit_sum": 201956,
+        "grant_commit_max": 18,
+        "queue_commit_sum": 67089,
+        "queue_commit_max": 3
+      },
+      "eu_totals": {
+        "cycles": 995168,
+        "fetch": 109090,
+        "su": 0,
+        "local_conflict": 109090,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 32,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 8000,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 46321
+        },
+        {
+          "bin": 2,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 27176,
+          "queue_commit": 7729
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 10273,
+          "queue_commit": 1770
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 5510,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3771,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 2460,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1900,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1310,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 890,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 840,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 630,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 440,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 230,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 220,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 170,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p8_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "ede6607552caa5eada961b70da91f89f400080c1491c833a6bffb27de7ed5f79",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p8_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "b666f6636299e2d63a5a9c68973060562be9ceaea88e762ce27a0648dd9906d2",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g6_p8_metis_multicast/label_init.tmp",
+        "label_init_sha256": "fbec13cb61a85d10e5233ee77c84f21d6022e19ac4bd35ed03c9d5e5ca6fa71d",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 6221,
+        "last_sweep": 10,
+        "last_cycle": 31101,
+        "steady_cycles_per_sweep": 3110.0
+      },
+      "throughput_msps": 257.2347266881029,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 8000,
+        "energy_pop": 8000,
+        "energy_pending": 0,
+        "sample_push": 8000,
+        "sample_pop": 8000,
+        "sample_pending": 0,
+        "label_local_record": 8000,
+        "label_global_record": 8000,
+        "label_phase_checks": 170,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 8000,
+        "expected_minimum_updates": 8000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 383520,
+          "average_wait_cycles": 0.284444,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 800,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 290600,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g6_p8_metis_push_stream_s4"
+  },
+  {
+    "case": "g6",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 16,
+    "phases": 17,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 2108.1,
+    "steady_cycles_per_sweep": 2108.0,
+    "instruction_mapping_sha256": "72e67f009c06ad96e90fe8410250ba50f69bc74ece41faf605cf916324b461eb",
+    "shared_variables": 800,
+    "remote_replicas": 11290,
+    "multicast_counters": {
+      "publications": 8000,
+      "deliveries": 112900,
+      "commits": 112900,
+      "record_full_wait": 560,
+      "rx_full_wait": 0,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 21079,
+        "phase_tail": 1630,
+        "rx_write_wait_wall_cycles": 1512,
+        "owner_publish_wait_wall_cycles": 929
+      },
+      "controller": {
+        "publish_events": 8000,
+        "publish_latency_sum": 8560,
+        "publish_latency_max": 14,
+        "publish_blocked": 560,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 112900,
+        "grant_commit_sum": 836990,
+        "grant_commit_max": 31,
+        "queue_commit_sum": 154171,
+        "queue_commit_max": 4
+      },
+      "eu_totals": {
+        "cycles": 1349056,
+        "fetch": 74751,
+        "su": 0,
+        "local_conflict": 74751,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 64,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 7890,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 77569
+        },
+        {
+          "bin": 2,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 26008,
+          "queue_commit": 29701
+        },
+        {
+          "bin": 3,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 12070,
+          "queue_commit": 5320
+        },
+        {
+          "bin": 4,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 9413,
+          "queue_commit": 310
+        },
+        {
+          "bin": 5,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 8042,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 7142,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 6332,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 5663,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 4665,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4309,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 4012,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3589,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3114,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 2820,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 15721,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p16_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "279aafbf4fb957dbec0c81c453262705e37d048add2b901abd78f7c736a992af",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p16_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "b666f6636299e2d63a5a9c68973060562be9ceaea88e762ce27a0648dd9906d2",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g6_p16_metis_multicast/label_init.tmp",
+        "label_init_sha256": "ef18d7664bbc5cdb4d196029ac1e04f246c2520da8bb4baa30945651de288c26",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 4217,
+        "last_sweep": 10,
+        "last_cycle": 21081,
+        "steady_cycles_per_sweep": 2108.0
+      },
+      "throughput_msps": 379.5066413662239,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 8000,
+        "energy_pop": 8000,
+        "energy_pending": 0,
+        "sample_push": 8000,
+        "sample_pop": 8000,
+        "sample_pending": 0,
+        "label_local_record": 8000,
+        "label_global_record": 8000,
+        "label_phase_checks": 170,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 8000,
+        "expected_minimum_updates": 8000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 383520,
+          "average_wait_cycles": 0.194908,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 800,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 318160,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g6_p16_metis_push_stream_s4"
+  },
+  {
+    "case": "g22",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 4,
+    "phases": 10,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 4182.1,
+    "steady_cycles_per_sweep": 4182.0,
+    "instruction_mapping_sha256": "b4300d6e42036181034d90dc2ac833d27a75406a95de650a95c81c10f8c7ac29",
+    "shared_variables": 2000,
+    "remote_replicas": 5868,
+    "multicast_counters": {
+      "publications": 20000,
+      "deliveries": 58680,
+      "commits": 58680,
+      "record_full_wait": 0,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 41819,
+        "phase_tail": 210,
+        "rx_write_wait_wall_cycles": 2014,
+        "owner_publish_wait_wall_cycles": 240
+      },
+      "controller": {
+        "publish_events": 20000,
+        "publish_latency_sum": 20000,
+        "publish_latency_max": 1,
+        "publish_blocked": 0,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 58680,
+        "grant_commit_sum": 143724,
+        "grant_commit_max": 10,
+        "queue_commit_sum": 63831,
+        "queue_commit_max": 3
+      },
+      "eu_totals": {
+        "cycles": 669104,
+        "fetch": 198487,
+        "su": 0,
+        "local_conflict": 198487,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 16,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 20000,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 53736
+        },
+        {
+          "bin": 2,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 41275,
+          "queue_commit": 4737
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 11734,
+          "queue_commit": 207
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3490,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1373,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 618,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 111,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 59,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 10,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 10,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p4_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "f09381814a65e02b4077611c28c7ace98cb7aed29aefc26cdd01aebacb6f7492",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p4_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "dffc3143d7eb9dbc39ba855e7dc91ec4ccbeb10066c17ad553883a007b6d64b6",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g22_p4_metis_multicast/label_init.tmp",
+        "label_init_sha256": "8a3f824de5eea7c3c0411217afa509bdab4924422aa7e2f45cd2ee6e310f4f3e",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 8365,
+        "last_sweep": 10,
+        "last_cycle": 41821,
+        "steady_cycles_per_sweep": 4182.0
+      },
+      "throughput_msps": 478.24007651841225,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 20000,
+        "energy_pop": 20000,
+        "energy_pending": 0,
+        "sample_push": 20000,
+        "sample_pop": 20000,
+        "sample_pending": 0,
+        "label_local_record": 20000,
+        "label_global_record": 20000,
+        "label_phase_checks": 100,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 20000,
+        "expected_minimum_updates": 20000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 399800,
+          "average_wait_cycles": 0.496466,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 2000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 20000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 219100,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g22_p4_metis_push_stream_s4"
+  },
+  {
+    "case": "g6",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 32,
+    "phases": 17,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 1956.1,
+    "steady_cycles_per_sweep": 1956.0,
+    "instruction_mapping_sha256": "aa680ca7321fc1f346c310ea25b80c1eddc8004afae59c4ad36a94e48fac94d6",
+    "shared_variables": 800,
+    "remote_replicas": 18722,
+    "multicast_counters": {
+      "publications": 8000,
+      "deliveries": 187220,
+      "commits": 187220,
+      "record_full_wait": 470,
+      "rx_full_wait": 0,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 19559,
+        "phase_tail": 1230,
+        "rx_write_wait_wall_cycles": 1361,
+        "owner_publish_wait_wall_cycles": 780
+      },
+      "controller": {
+        "publish_events": 8000,
+        "publish_latency_sum": 8470,
+        "publish_latency_max": 13,
+        "publish_blocked": 470,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 187220,
+        "grant_commit_sum": 1059514,
+        "grant_commit_max": 28,
+        "queue_commit_sum": 215117,
+        "queue_commit_max": 4
+      },
+      "eu_totals": {
+        "cycles": 2503552,
+        "fetch": 22714,
+        "su": 0,
+        "local_conflict": 22714,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 128,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 7910,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 161086
+        },
+        {
+          "bin": 2,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 56487,
+          "queue_commit": 24511
+        },
+        {
+          "bin": 3,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 28470,
+          "queue_commit": 1483
+        },
+        {
+          "bin": 4,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 19155,
+          "queue_commit": 140
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 14608,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 11758,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 9757,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 7682,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 6463,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 5300,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4820,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4240,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 3650,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3300,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 11530,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p32_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "a9c4a36364fba0fea5052e90184b3c326254637f4af6ff92109eab32cb0ab214",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p32_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "b666f6636299e2d63a5a9c68973060562be9ceaea88e762ce27a0648dd9906d2",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g6_p32_metis_multicast/label_init.tmp",
+        "label_init_sha256": "b80f4b7dac1086e595b4c50f55ded06a0878907bfcc11354210a39e4068c49de",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 3913,
+        "last_sweep": 10,
+        "last_cycle": 19561,
+        "steady_cycles_per_sweep": 1956.0
+      },
+      "throughput_msps": 408.9979550102249,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 8000,
+        "energy_pop": 8000,
+        "energy_pending": 0,
+        "sample_push": 8000,
+        "sample_pop": 8000,
+        "sample_pending": 0,
+        "label_local_record": 8000,
+        "label_global_record": 8000,
+        "label_phase_checks": 170,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 8000,
+        "expected_minimum_updates": 8000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 383520,
+          "average_wait_cycles": 0.0592251,
+          "max_wait_cycles": 2
+        }
+      },
+      "application": {
+        "variables": 800,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 337180,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g6_p32_metis_push_stream_s4"
+  },
+  {
+    "case": "g22",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 8,
+    "phases": 10,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 2274.4,
+    "steady_cycles_per_sweep": 2274.0,
+    "instruction_mapping_sha256": "e6d7aab891969da1003bab0d8c91f380af931b5a5c1485f39e1573c2c31e5ed5",
+    "shared_variables": 2000,
+    "remote_replicas": 12085,
+    "multicast_counters": {
+      "publications": 20000,
+      "deliveries": 120850,
+      "commits": 120850,
+      "record_full_wait": 480,
+      "rx_full_wait": 119,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 22742,
+        "phase_tail": 854,
+        "rx_write_wait_wall_cycles": 3466,
+        "owner_publish_wait_wall_cycles": 1230
+      },
+      "controller": {
+        "publish_events": 20000,
+        "publish_latency_sum": 20480,
+        "publish_latency_max": 10,
+        "publish_blocked": 480,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 120850,
+        "grant_commit_sum": 706700,
+        "grant_commit_max": 27,
+        "queue_commit_sum": 194296,
+        "queue_commit_max": 5
+      },
+      "eu_totals": {
+        "cycles": 727744,
+        "fetch": 193817,
+        "su": 0,
+        "local_conflict": 193817,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 32,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 19880,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 68469
+        },
+        {
+          "bin": 2,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 25071,
+          "queue_commit": 36722
+        },
+        {
+          "bin": 3,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 19192,
+          "queue_commit": 10729
+        },
+        {
+          "bin": 4,
+          "gl": 40,
+          "miss": 0,
+          "grant_commit": 14812,
+          "queue_commit": 4454
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 11730,
+          "queue_commit": 476
+        },
+        {
+          "bin": 6,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 9464,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 30,
+          "miss": 0,
+          "grant_commit": 7757,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 6525,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 5071,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 4273,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4015,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3477,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 2544,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1980,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4939,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p8_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "d1032b981e5c7c9ca1f6e04da986b79938bff33dbc1b1174b0740475543d70e0",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p8_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "dffc3143d7eb9dbc39ba855e7dc91ec4ccbeb10066c17ad553883a007b6d64b6",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g22_p8_metis_multicast/label_init.tmp",
+        "label_init_sha256": "d3fb1d4f4b3e970c9741fac33bd7392ba731628f999b9d7f4ecc3a0518ba93ea",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 4552,
+        "last_sweep": 10,
+        "last_cycle": 22744,
+        "steady_cycles_per_sweep": 2274.0
+      },
+      "throughput_msps": 879.5074758135444,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 20000,
+        "energy_pop": 20000,
+        "energy_pending": 0,
+        "sample_push": 20000,
+        "sample_pop": 20000,
+        "sample_pending": 0,
+        "label_local_record": 20000,
+        "label_global_record": 20000,
+        "label_phase_checks": 100,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 20000,
+        "expected_minimum_updates": 20000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 399800,
+          "average_wait_cycles": 0.484785,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 2000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 20000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 267660,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g22_p8_metis_push_stream_s4"
+  },
+  {
+    "case": "g22",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 16,
+    "phases": 10,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 1737.1,
+    "steady_cycles_per_sweep": 1737.0,
+    "instruction_mapping_sha256": "9e904cfeed7c484282cde6907d6336cc90001e4315614246c267d5dabc0fff42",
+    "shared_variables": 2000,
+    "remote_replicas": 19097,
+    "multicast_counters": {
+      "publications": 20000,
+      "deliveries": 190970,
+      "commits": 190970,
+      "record_full_wait": 66233,
+      "rx_full_wait": 990,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 17369,
+        "phase_tail": 1159,
+        "rx_write_wait_wall_cycles": 3454,
+        "owner_publish_wait_wall_cycles": 11432
+      },
+      "controller": {
+        "publish_events": 20000,
+        "publish_latency_sum": 86233,
+        "publish_latency_max": 38,
+        "publish_blocked": 66233,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 190970,
+        "grant_commit_sum": 3224072,
+        "grant_commit_max": 55,
+        "queue_commit_sum": 524782,
+        "queue_commit_max": 6
+      },
+      "eu_totals": {
+        "cycles": 1111616,
+        "fetch": 188654,
+        "su": 0,
+        "local_conflict": 188654,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 64,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 13113,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 37264
+        },
+        {
+          "bin": 2,
+          "gl": 743,
+          "miss": 0,
+          "grant_commit": 9784,
+          "queue_commit": 42135
+        },
+        {
+          "bin": 3,
+          "gl": 501,
+          "miss": 0,
+          "grant_commit": 6774,
+          "queue_commit": 47036
+        },
+        {
+          "bin": 4,
+          "gl": 439,
+          "miss": 0,
+          "grant_commit": 6647,
+          "queue_commit": 60739
+        },
+        {
+          "bin": 5,
+          "gl": 391,
+          "miss": 0,
+          "grant_commit": 7620,
+          "queue_commit": 3592
+        },
+        {
+          "bin": 6,
+          "gl": 396,
+          "miss": 0,
+          "grant_commit": 6643,
+          "queue_commit": 204
+        },
+        {
+          "bin": 7,
+          "gl": 411,
+          "miss": 0,
+          "grant_commit": 6883,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 293,
+          "miss": 0,
+          "grant_commit": 6584,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 517,
+          "miss": 0,
+          "grant_commit": 6159,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 402,
+          "miss": 0,
+          "grant_commit": 6839,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 310,
+          "miss": 0,
+          "grant_commit": 6818,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 288,
+          "miss": 0,
+          "grant_commit": 6165,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 171,
+          "miss": 0,
+          "grant_commit": 6224,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 220,
+          "miss": 0,
+          "grant_commit": 5980,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 1805,
+          "miss": 0,
+          "grant_commit": 101850,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p16_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "94a096ba9fc1c65f13d9094930d9e89a42d5c8879e168419e91302a3dc328caa",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p16_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "dffc3143d7eb9dbc39ba855e7dc91ec4ccbeb10066c17ad553883a007b6d64b6",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g22_p16_metis_multicast/label_init.tmp",
+        "label_init_sha256": "ecb7ebd45a2dd77f46e908a696e2cf55ec0925d814d919fff78eb5ed9fdb7ab4",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 3475,
+        "last_sweep": 10,
+        "last_cycle": 17371,
+        "steady_cycles_per_sweep": 1737.0
+      },
+      "throughput_msps": 1151.4104778353483,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 20000,
+        "energy_pop": 20000,
+        "energy_pending": 0,
+        "sample_push": 20000,
+        "sample_pop": 20000,
+        "sample_pending": 0,
+        "label_local_record": 20000,
+        "label_global_record": 20000,
+        "label_phase_checks": 100,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 20000,
+        "expected_minimum_updates": 20000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 399800,
+          "average_wait_cycles": 0.471871,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 2000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 20000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 294260,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g22_p16_metis_push_stream_s4"
+  },
+  {
+    "case": "g6",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 64,
+    "phases": 17,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 1847.1,
+    "steady_cycles_per_sweep": 1847.0,
+    "instruction_mapping_sha256": "97e461173a968a15b577de0c58f3a4890880e99a5c27bc76962f5a961e99bec8",
+    "shared_variables": 800,
+    "remote_replicas": 25744,
+    "multicast_counters": {
+      "publications": 8000,
+      "deliveries": 257440,
+      "commits": 257440,
+      "record_full_wait": 130,
+      "rx_full_wait": 0,
+      "rx_high_water": 2,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 18469,
+        "phase_tail": 690,
+        "rx_write_wait_wall_cycles": 1000,
+        "owner_publish_wait_wall_cycles": 500
+      },
+      "controller": {
+        "publish_events": 8000,
+        "publish_latency_sum": 8130,
+        "publish_latency_max": 6,
+        "publish_blocked": 130,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 257440,
+        "grant_commit_sum": 861690,
+        "grant_commit_max": 22,
+        "queue_commit_sum": 267250,
+        "queue_commit_max": 3
+      },
+      "eu_totals": {
+        "cycles": 4728064,
+        "fetch": 3150,
+        "su": 0,
+        "local_conflict": 3150,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 256,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 7950,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 247640
+        },
+        {
+          "bin": 2,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 137449,
+          "queue_commit": 9790
+        },
+        {
+          "bin": 3,
+          "gl": 20,
+          "miss": 0,
+          "grant_commit": 46022,
+          "queue_commit": 10
+        },
+        {
+          "bin": 4,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 25569,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 15740,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 9810,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 6940,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 5000,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 3360,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 2300,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1820,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1160,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 830,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 590,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 850,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p64_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "64162aa6e19c633128f0bd91bdff1f2271120895186cf427fa29bdd3ac8ba71d",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g6_p64_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "b666f6636299e2d63a5a9c68973060562be9ceaea88e762ce27a0648dd9906d2",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g6_p64_metis_multicast/label_init.tmp",
+        "label_init_sha256": "57f0242bfd2c4a6ddaeb9d896464daed2f352b9767ad9ce151b569da49ff89ac",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 3695,
+        "last_sweep": 10,
+        "last_cycle": 18471,
+        "steady_cycles_per_sweep": 1847.0
+      },
+      "throughput_msps": 433.1348132106118,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 8000,
+        "energy_pop": 8000,
+        "energy_pending": 0,
+        "sample_push": 8000,
+        "sample_pop": 8000,
+        "sample_pending": 0,
+        "label_local_record": 8000,
+        "label_global_record": 8000,
+        "label_phase_checks": 170,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 8000,
+        "expected_minimum_updates": 8000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 383520,
+          "average_wait_cycles": 0.00821339,
+          "max_wait_cycles": 2
+        }
+      },
+      "application": {
+        "variables": 800,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 351180,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g6_p64_metis_push_stream_s4"
+  },
+  {
+    "case": "g49",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 4,
+    "phases": 2,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 1216.1,
+    "steady_cycles_per_sweep": 1216.0,
+    "instruction_mapping_sha256": "211a3aa00332eb3d5e4390ff1cf90cb8616e1f3b0a0354247465e994e6df8646",
+    "shared_variables": 240,
+    "remote_replicas": 240,
+    "multicast_counters": {
+      "publications": 2400,
+      "deliveries": 2400,
+      "commits": 2400,
+      "record_full_wait": 0,
+      "rx_full_wait": 0,
+      "rx_high_water": 1,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 12159,
+        "phase_tail": 0,
+        "rx_write_wait_wall_cycles": 0,
+        "owner_publish_wait_wall_cycles": 0
+      },
+      "controller": {
+        "publish_events": 2400,
+        "publish_latency_sum": 2400,
+        "publish_latency_max": 1,
+        "publish_blocked": 0,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 2400,
+        "grant_commit_sum": 4870,
+        "grant_commit_max": 3,
+        "queue_commit_sum": 2400,
+        "queue_commit_max": 1
+      },
+      "eu_totals": {
+        "cycles": 194544,
+        "fetch": 35970,
+        "su": 0,
+        "local_conflict": 35970,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 16,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 2400,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 2400
+        },
+        {
+          "bin": 2,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 2330,
+          "queue_commit": 0
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 70,
+          "queue_commit": 0
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p4_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "9679cf4586b5d252daf575cdd7b6cec726eca5f6da6d1a5586c3a124df3d57f2",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p4_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "a1d522ef974ee61d27d55e32e8a54150e1ce8d1b40226b9fc5dd19c7254a0f49",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g49_p4_metis_multicast/label_init.tmp",
+        "label_init_sha256": "62ef017f004bcfdee3f57719a38ba4c45b33d59c27d33e4f485fcafbbe55cf4d",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 2433,
+        "last_sweep": 10,
+        "last_cycle": 12161,
+        "steady_cycles_per_sweep": 1216.0
+      },
+      "throughput_msps": 2467.1052631578946,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 30000,
+        "energy_pop": 30000,
+        "energy_pending": 0,
+        "sample_push": 30000,
+        "sample_pop": 30000,
+        "sample_pending": 0,
+        "label_local_record": 30000,
+        "label_global_record": 2400,
+        "label_phase_checks": 20,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 30000,
+        "expected_minimum_updates": 30000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 120000,
+          "average_wait_cycles": 0.29975,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 3000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 2400,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 2560,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g49_p4_metis_push_stream_s4"
+  },
+  {
+    "case": "g22",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 32,
+    "phases": 10,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 1303.0,
+    "steady_cycles_per_sweep": 1303.0,
+    "instruction_mapping_sha256": "e94867718f2bcd8a58fe0b97e9e51098171b05f7849c101a142791cd9d541245",
+    "shared_variables": 2000,
+    "remote_replicas": 25166,
+    "multicast_counters": {
+      "publications": 20000,
+      "deliveries": 251660,
+      "commits": 251660,
+      "record_full_wait": 70625,
+      "rx_full_wait": 31,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 13028,
+        "phase_tail": 794,
+        "rx_write_wait_wall_cycles": 2319,
+        "owner_publish_wait_wall_cycles": 8367
+      },
+      "controller": {
+        "publish_events": 20000,
+        "publish_latency_sum": 90625,
+        "publish_latency_max": 29,
+        "publish_blocked": 70625,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 251660,
+        "grant_commit_sum": 2658382,
+        "grant_commit_max": 49,
+        "queue_commit_sum": 475289,
+        "queue_commit_max": 5
+      },
+      "eu_totals": {
+        "cycles": 1667584,
+        "fetch": 177094,
+        "su": 0,
+        "local_conflict": 177094,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 128,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 10903,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 106736
+        },
+        {
+          "bin": 2,
+          "gl": 1140,
+          "miss": 0,
+          "grant_commit": 34170,
+          "queue_commit": 84023
+        },
+        {
+          "bin": 3,
+          "gl": 803,
+          "miss": 0,
+          "grant_commit": 20249,
+          "queue_commit": 43221
+        },
+        {
+          "bin": 4,
+          "gl": 806,
+          "miss": 0,
+          "grant_commit": 16853,
+          "queue_commit": 17556
+        },
+        {
+          "bin": 5,
+          "gl": 692,
+          "miss": 0,
+          "grant_commit": 14867,
+          "queue_commit": 124
+        },
+        {
+          "bin": 6,
+          "gl": 688,
+          "miss": 0,
+          "grant_commit": 14062,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 561,
+          "miss": 0,
+          "grant_commit": 12636,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 587,
+          "miss": 0,
+          "grant_commit": 10574,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 455,
+          "miss": 0,
+          "grant_commit": 11011,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 470,
+          "miss": 0,
+          "grant_commit": 10248,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 326,
+          "miss": 0,
+          "grant_commit": 9970,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 365,
+          "miss": 0,
+          "grant_commit": 9710,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 230,
+          "miss": 0,
+          "grant_commit": 8397,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 232,
+          "miss": 0,
+          "grant_commit": 8206,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 1742,
+          "miss": 0,
+          "grant_commit": 70707,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p32_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "1ec8071c86c57d96be88d8cd4ea5b7015e05cb724a849a7ee6485cff0aaa3e12",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p32_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "dffc3143d7eb9dbc39ba855e7dc91ec4ccbeb10066c17ad553883a007b6d64b6",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g22_p32_metis_multicast/label_init.tmp",
+        "label_init_sha256": "fdfe72f5e945482220c390cff90fccf35b43aefa07c530aea105a87d857c80d9",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 2606,
+        "last_sweep": 10,
+        "last_cycle": 13030,
+        "steady_cycles_per_sweep": 1303.0
+      },
+      "throughput_msps": 1534.9194167306216,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 20000,
+        "energy_pop": 20000,
+        "energy_pending": 0,
+        "sample_push": 20000,
+        "sample_pop": 20000,
+        "sample_pending": 0,
+        "label_local_record": 20000,
+        "label_global_record": 20000,
+        "label_phase_checks": 100,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 20000,
+        "expected_minimum_updates": 20000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 399800,
+          "average_wait_cycles": 0.442956,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 2000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 20000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 315180,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g22_p32_metis_push_stream_s4"
+  },
+  {
+    "case": "g49",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 8,
+    "phases": 2,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 636.1,
+    "steady_cycles_per_sweep": 636.0,
+    "instruction_mapping_sha256": "e58d7371bcb5c6d802a004ca73464436cba81096b99796fad4a458648da02172",
+    "shared_variables": 486,
+    "remote_replicas": 486,
+    "multicast_counters": {
+      "publications": 4860,
+      "deliveries": 4860,
+      "commits": 4860,
+      "record_full_wait": 0,
+      "rx_full_wait": 0,
+      "rx_high_water": 2,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 6359,
+        "phase_tail": 0,
+        "rx_write_wait_wall_cycles": 11,
+        "owner_publish_wait_wall_cycles": 71
+      },
+      "controller": {
+        "publish_events": 4860,
+        "publish_latency_sum": 4860,
+        "publish_latency_max": 1,
+        "publish_blocked": 0,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 4860,
+        "grant_commit_sum": 9876,
+        "grant_commit_max": 3,
+        "queue_commit_sum": 4881,
+        "queue_commit_max": 2
+      },
+      "eu_totals": {
+        "cycles": 203488,
+        "fetch": 35917,
+        "su": 0,
+        "local_conflict": 35917,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 32,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 4860,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 4839
+        },
+        {
+          "bin": 2,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 4704,
+          "queue_commit": 21
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 156,
+          "queue_commit": 0
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p8_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "1297f37268518f0ad8bc36a75d6ec6e4c9fe9bf1505d17128740bfc85c298283",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p8_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "a1d522ef974ee61d27d55e32e8a54150e1ce8d1b40226b9fc5dd19c7254a0f49",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g49_p8_metis_multicast/label_init.tmp",
+        "label_init_sha256": "f68711127594e32a833fdae6827650329248bebafc54453592d121b149ec4ec1",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 1273,
+        "last_sweep": 10,
+        "last_cycle": 6361,
+        "steady_cycles_per_sweep": 636.0
+      },
+      "throughput_msps": 4716.981132075472,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 30000,
+        "energy_pop": 30000,
+        "energy_pending": 0,
+        "sample_push": 30000,
+        "sample_pop": 30000,
+        "sample_pending": 0,
+        "label_local_record": 30000,
+        "label_global_record": 4860,
+        "label_phase_checks": 20,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 30000,
+        "expected_minimum_updates": 30000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 120000,
+          "average_wait_cycles": 0.299308,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 3000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 4860,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 5440,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g49_p8_metis_push_stream_s4"
+  },
+  {
+    "case": "g49",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 16,
+    "phases": 2,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 338.3,
+    "steady_cycles_per_sweep": 338.0,
+    "instruction_mapping_sha256": "16b7d5779e40b480990f0c6c7a16f9e176567eb05daf3b2ea3b392a2aba8d7fb",
+    "shared_variables": 819,
+    "remote_replicas": 883,
+    "multicast_counters": {
+      "publications": 8190,
+      "deliveries": 8830,
+      "commits": 8830,
+      "record_full_wait": 10,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 3381,
+        "phase_tail": 30,
+        "rx_write_wait_wall_cycles": 607,
+        "owner_publish_wait_wall_cycles": 693
+      },
+      "controller": {
+        "publish_events": 8190,
+        "publish_latency_sum": 8200,
+        "publish_latency_max": 2,
+        "publish_blocked": 10,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 8830,
+        "grant_commit_sum": 21888,
+        "grant_commit_max": 8,
+        "queue_commit_sum": 10807,
+        "queue_commit_max": 4
+      },
+      "eu_totals": {
+        "cycles": 216384,
+        "fetch": 35547,
+        "su": 0,
+        "local_conflict": 35547,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 64,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 8180,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 7173
+        },
+        {
+          "bin": 2,
+          "gl": 10,
+          "miss": 0,
+          "grant_commit": 6285,
+          "queue_commit": 1424
+        },
+        {
+          "bin": 3,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 1497,
+          "queue_commit": 146
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 624,
+          "queue_commit": 87
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 283,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 81,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 50,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 10,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p16_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "c3c5268b47da1e2b7d623b887af48b2ac875b27191aab5bce6acc9a2d9d866fa",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p16_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "a1d522ef974ee61d27d55e32e8a54150e1ce8d1b40226b9fc5dd19c7254a0f49",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g49_p16_metis_multicast/label_init.tmp",
+        "label_init_sha256": "5f66e5221f9d30994e4f61f3fa3b9f04a548ef71721081f6dd273368cca2118d",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 679,
+        "last_sweep": 10,
+        "last_cycle": 3383,
+        "steady_cycles_per_sweep": 338.0
+      },
+      "throughput_msps": 8875.739644970414,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 30000,
+        "energy_pop": 30000,
+        "energy_pending": 0,
+        "sample_push": 30000,
+        "sample_pop": 30000,
+        "sample_pending": 0,
+        "label_local_record": 30000,
+        "label_global_record": 8190,
+        "label_phase_checks": 20,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 30000,
+        "expected_minimum_updates": 30000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 120000,
+          "average_wait_cycles": 0.296225,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 3000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 8190,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 9140,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g49_p16_metis_push_stream_s4"
+  },
+  {
+    "case": "g49",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 32,
+    "phases": 2,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 194.8,
+    "steady_cycles_per_sweep": 195.0,
+    "instruction_mapping_sha256": "dab0e8c59caf0e25c6870597a8bc6d082b953e71ce04f1e29aeb14248010fe1c",
+    "shared_variables": 1167,
+    "remote_replicas": 1295,
+    "multicast_counters": {
+      "publications": 11670,
+      "deliveries": 12950,
+      "commits": 12950,
+      "record_full_wait": 104,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 1946,
+        "phase_tail": 41,
+        "rx_write_wait_wall_cycles": 598,
+        "owner_publish_wait_wall_cycles": 1207
+      },
+      "controller": {
+        "publish_events": 11670,
+        "publish_latency_sum": 11774,
+        "publish_latency_max": 3,
+        "publish_blocked": 104,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 12950,
+        "grant_commit_sum": 31118,
+        "grant_commit_max": 12,
+        "queue_commit_sum": 15032,
+        "queue_commit_max": 4
+      },
+      "eu_totals": {
+        "cycles": 249088,
+        "fetch": 35774,
+        "su": 0,
+        "local_conflict": 35774,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 128,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 11567,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 11159
+        },
+        {
+          "bin": 2,
+          "gl": 102,
+          "miss": 0,
+          "grant_commit": 9621,
+          "queue_commit": 1515
+        },
+        {
+          "bin": 3,
+          "gl": 1,
+          "miss": 0,
+          "grant_commit": 2201,
+          "queue_commit": 261
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 762,
+          "queue_commit": 15
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 202,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 64,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 44,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 19,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 14,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 13,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 5,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 5,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p32_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "40fd04d374e8c67d9b51942124a09e149659a9f7c15ebcbd1888fd8bcad56a37",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p32_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "a1d522ef974ee61d27d55e32e8a54150e1ce8d1b40226b9fc5dd19c7254a0f49",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g49_p32_metis_multicast/label_init.tmp",
+        "label_init_sha256": "55736acfa7b1272168e9e2007865e12e36cc858494c0f7ace5fc6276c118bea5",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 388,
+        "last_sweep": 10,
+        "last_cycle": 1948,
+        "steady_cycles_per_sweep": 195.0
+      },
+      "throughput_msps": 15384.615384615385,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 30000,
+        "energy_pop": 30000,
+        "energy_pending": 0,
+        "sample_push": 30000,
+        "sample_pop": 30000,
+        "sample_pending": 0,
+        "label_local_record": 30000,
+        "label_global_record": 11670,
+        "label_phase_checks": 20,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 30000,
+        "expected_minimum_updates": 30000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 120000,
+          "average_wait_cycles": 0.298117,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 3000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 11670,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 13760,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g49_p32_metis_push_stream_s4"
+  },
+  {
+    "case": "g22",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 64,
+    "phases": 10,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 900.0,
+    "steady_cycles_per_sweep": 900.0,
+    "instruction_mapping_sha256": "46314470d50830f1bda3431dcf07bfc347141aea57feacc79ed0d2ef7b52e737",
+    "shared_variables": 2000,
+    "remote_replicas": 29280,
+    "multicast_counters": {
+      "publications": 20000,
+      "deliveries": 292800,
+      "commits": 292800,
+      "record_full_wait": 38391,
+      "rx_full_wait": 0,
+      "rx_high_water": 4,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 8998,
+        "phase_tail": 596,
+        "rx_write_wait_wall_cycles": 1534,
+        "owner_publish_wait_wall_cycles": 5463
+      },
+      "controller": {
+        "publish_events": 20000,
+        "publish_latency_sum": 58391,
+        "publish_latency_max": 17,
+        "publish_blocked": 38391,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 292800,
+        "grant_commit_sum": 1622542,
+        "grant_commit_max": 33,
+        "queue_commit_sum": 396163,
+        "queue_commit_max": 4
+      },
+      "eu_totals": {
+        "cycles": 2303488,
+        "fetch": 120745,
+        "su": 0,
+        "local_conflict": 120745,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 256,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 11665,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 207176
+        },
+        {
+          "bin": 2,
+          "gl": 1486,
+          "miss": 0,
+          "grant_commit": 84720,
+          "queue_commit": 69296
+        },
+        {
+          "bin": 3,
+          "gl": 1031,
+          "miss": 0,
+          "grant_commit": 43711,
+          "queue_commit": 14917
+        },
+        {
+          "bin": 4,
+          "gl": 1031,
+          "miss": 0,
+          "grant_commit": 31902,
+          "queue_commit": 1411
+        },
+        {
+          "bin": 5,
+          "gl": 1083,
+          "miss": 0,
+          "grant_commit": 23855,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 864,
+          "miss": 0,
+          "grant_commit": 19624,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 796,
+          "miss": 0,
+          "grant_commit": 16489,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 569,
+          "miss": 0,
+          "grant_commit": 14033,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 439,
+          "miss": 0,
+          "grant_commit": 11547,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 451,
+          "miss": 0,
+          "grant_commit": 9330,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 206,
+          "miss": 0,
+          "grant_commit": 8143,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 139,
+          "miss": 0,
+          "grant_commit": 6649,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 66,
+          "miss": 0,
+          "grant_commit": 4988,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 97,
+          "miss": 0,
+          "grant_commit": 4377,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 77,
+          "miss": 0,
+          "grant_commit": 13432,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p64_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "53e1695109b9fae6d8aaf768b941789b789ba3bdbeb6202c71c58234a75bbc35",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g22_p64_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "dffc3143d7eb9dbc39ba855e7dc91ec4ccbeb10066c17ad553883a007b6d64b6",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g22_p64_metis_multicast/label_init.tmp",
+        "label_init_sha256": "7e4a2cc00865413bbd15e4180257a15091b9aec5c55dad2ad8c91498f7eebc20",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 1800,
+        "last_sweep": 10,
+        "last_cycle": 9000,
+        "steady_cycles_per_sweep": 900.0
+      },
+      "throughput_msps": 2222.222222222222,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 20000,
+        "energy_pop": 20000,
+        "energy_pending": 0,
+        "sample_push": 20000,
+        "sample_pop": 20000,
+        "sample_pending": 0,
+        "label_local_record": 20000,
+        "label_global_record": 20000,
+        "label_phase_checks": 100,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 20000,
+        "expected_minimum_updates": 20000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 399800,
+          "average_wait_cycles": 0.302014,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 2000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 20000,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 329380,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g22_p64_metis_push_stream_s4"
+  },
+  {
+    "case": "g49",
+    "partitioner": "metis",
+    "label_sync_mode": "push_stream",
+    "slots": 4,
+    "blocks": 64,
+    "phases": 2,
+    "simulator": "Synopsys VCS Q-2020.03-SP2-7 RTL",
+    "strict_pass": true,
+    "paper_cycles_per_sweep": 140.2,
+    "steady_cycles_per_sweep": 140.625,
+    "instruction_mapping_sha256": "f5b10b45e7fb9ddd9f35f054958e82d44b38af347d79bb469d656db615eea64c",
+    "shared_variables": 1531,
+    "remote_replicas": 1787,
+    "multicast_counters": {
+      "publications": 15310,
+      "deliveries": 17870,
+      "commits": 17870,
+      "record_full_wait": 110,
+      "rx_full_wait": 0,
+      "rx_high_water": 3,
+      "idle": 1
+    },
+    "profile": {
+      "top": {
+        "cycles": 1400,
+        "phase_tail": 40,
+        "rx_write_wait_wall_cycles": 525,
+        "owner_publish_wait_wall_cycles": 1061
+      },
+      "controller": {
+        "publish_events": 15310,
+        "publish_latency_sum": 15420,
+        "publish_latency_max": 3,
+        "publish_blocked": 110,
+        "miss_events": 0,
+        "miss_latency_sum": 0,
+        "miss_latency_max": 0,
+        "pre_record_client_cycles": 0,
+        "route_client_cycles": 0,
+        "sram_client_cycles": 0,
+        "deliveries": 17870,
+        "grant_commit_sum": 40466,
+        "grant_commit_max": 7,
+        "queue_commit_sum": 19251,
+        "queue_commit_max": 3
+      },
+      "eu_totals": {
+        "cycles": 358400,
+        "fetch": 35270,
+        "su": 292,
+        "local_conflict": 35270,
+        "global_request_cycles": 0,
+        "global_blocked": 0,
+        "global_events": 0,
+        "global_latency_sum": 0,
+        "global_latency_max": 0
+      },
+      "eu_count": 256,
+      "histograms": [
+        {
+          "bin": 0,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 1,
+          "gl": 15202,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 16546
+        },
+        {
+          "bin": 2,
+          "gl": 106,
+          "miss": 0,
+          "grant_commit": 14265,
+          "queue_commit": 1267
+        },
+        {
+          "bin": 3,
+          "gl": 2,
+          "miss": 0,
+          "grant_commit": 2780,
+          "queue_commit": 57
+        },
+        {
+          "bin": 4,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 589,
+          "queue_commit": 0
+        },
+        {
+          "bin": 5,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 183,
+          "queue_commit": 0
+        },
+        {
+          "bin": 6,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 46,
+          "queue_commit": 0
+        },
+        {
+          "bin": 7,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 7,
+          "queue_commit": 0
+        },
+        {
+          "bin": 8,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 9,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 10,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 11,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 12,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 13,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 14,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        },
+        {
+          "bin": 15,
+          "gl": 0,
+          "miss": 0,
+          "grant_commit": 0,
+          "queue_commit": 0
+        }
+      ]
+    },
+    "metrics": {
+      "schema_version": 4,
+      "inputs": {
+        "simulation_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p64_metis_push_stream_s4/sim.log",
+        "simulation_log_sha256": "b167b9a3fda518c6de079e86509d8b16da5fa6df20e8c9aa4c76b654dde0a9c9",
+        "analyzer_log": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/results/g49_p64_metis_push_stream_s4/analyzer.log",
+        "analyzer_log_sha256": "a1d522ef974ee61d27d55e32e8a54150e1ce8d1b40226b9fc5dd19c7254a0f49",
+        "label_init": "/home/almalinux/work/AMARA-fig12-broadcast2-20261011/inputs/backend/local_v2_g49_p64_metis_multicast/label_init.tmp",
+        "label_init_sha256": "9d1b83a99df0dd7b90feb1e2fafe25f834b1a00d85704ab8c5ebefd948fc5360",
+        "snapshot_dir": null
+      },
+      "frequency_ghz": 1.0,
+      "measurement": {
+        "discard_initial_sweeps": 1
+      },
+      "sweep": {
+        "first_sweep": 2,
+        "first_cycle": 277,
+        "last_sweep": 10,
+        "last_cycle": 1402,
+        "steady_cycles_per_sweep": 140.625
+      },
+      "throughput_msps": 21333.333333333332,
+      "tracker": {
+        "energy_push": 0,
+        "energy_queue_push": 30000,
+        "energy_pop": 30000,
+        "energy_pending": 0,
+        "sample_push": 30000,
+        "sample_pop": 30000,
+        "sample_pending": 0,
+        "label_local_record": 30000,
+        "label_global_record": 15310,
+        "label_phase_checks": 20,
+        "new_lmem_wb_record": 0,
+        "new_lmem_wb_check": 0,
+        "label_pending": 0,
+        "errors": 0
+      },
+      "label_update_coverage": {
+        "source": "owner_local_label_updates",
+        "recorded_updates": 30000,
+        "expected_minimum_updates": 30000,
+        "sufficient": true,
+        "note": "label_pending is reported but allowed to be nonzero at a forced stop when recorded updates cover every variable in every completed sweep"
+      },
+      "memory": {
+        "glmem": {
+          "total_requests": 0,
+          "average_wait_cycles": 0.0,
+          "max_wait_cycles": 0
+        },
+        "llmem": {
+          "total_requests": 120017,
+          "average_wait_cycles": 0.293875,
+          "max_wait_cycles": 3
+        }
+      },
+      "application": {
+        "variables": 3000,
+        "unresolved": 0,
+        "color": null,
+        "maxcut": null,
+        "invalid_binary_label_count": 0
+      },
+      "checker_pass": true,
+      "global_integrity": {
+        "verified": false,
+        "shared_labels": null,
+        "owner_global_mismatches": null,
+        "missing_snapshot_entries": null,
+        "expected_global_updates": null,
+        "recorded_global_updates": 15310,
+        "global_update_coverage_sufficient": null
+      },
+      "cache_freshness": {
+        "required": true,
+        "verified": true,
+        "mode": "newlmem",
+        "remote_operand_checks": 19260,
+        "stale_cache_hits": 0
+      },
+      "strict_pass": true,
+      "strict_pass_definition": "independent oracle; full owner updates; exact publication/replica conservation; phase owner/replica SRAM checks; direct freshness on actual remote operands; GL SRAM absent",
+      "memory_integrity": {
+        "mode": "no_global_memory",
+        "hardware_global_present": false,
+        "phase_owner_and_replica_sram_check": true
+      }
+    },
+    "point_id": "g49_p64_metis_push_stream_s4"
+  }
+]

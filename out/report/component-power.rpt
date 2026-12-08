@@ -1,0 +1,175 @@
+Information: Updating design information... (UID-85)
+Warning: Design 'GGG_top_B32_GLMEM_ADDR_W12_GLMEM_SUB_NUM16' contains 2 high-fanout nets. A fanout number of 1000 will be used for delay calculations involving these nets. (TIM-134)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+Warning: Design has unannotated black box outputs. (PWR-428)
+ 
+****************************************
+Report : power
+        -hier
+        -analysis_effort low
+Design : GGG_top_B32_GLMEM_ADDR_W12_GLMEM_SUB_NUM16
+Version: R-2020.09-SP4
+Date   : Tue Dec  8 02:01:05 2026
+****************************************
+
+
+Library(s) Used:
+
+    sch280pp57_cln05fb41001_base_ulvtll_tt_typical_max_0p75v_25c (File: /home/almalinux/pdk/sch280pp57_cln05fb41001_base_ulvtll_tt_typical_max_0p75v_25c.db)
+
+
+Operating Conditions: tt_typical_max_0p75v_25c   Library: sch280pp57_cln05fb41001_base_ulvtll_tt_typical_max_0p75v_25c
+Wire Load Model Mode: top
+
+Design        Wire Load Model            Library
+------------------------------------------------
+GGG_top_B32_GLMEM_ADDR_W12_GLMEM_SUB_NUM16 Zero sch280pp57_cln05fb41001_base_ulvtll_tt_typical_max_0p75v_25c
+
+
+Global Operating Voltage = 0.75 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000pf
+    Time Units = 1ns
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1uW
+
+
+--------------------------------------------------------------------------------
+                                       Switch   Int      Leak     Total
+Hierarchy                              Power    Power    Power    Power    %
+--------------------------------------------------------------------------------
+GGG_top_B32_GLMEM_ADDR_W12_GLMEM_SUB_NUM16   24.061  112.303 3.07e+03  139.437 100.0
+  inst_mc (first_read_multicast_B32_U4_AW12_BANKS16_SLOTS4_RXDEPTH4)    8.146   33.566 1.93e+03   43.644  31.3
+  inst_top_scheduler (top_scheduler_B32_U4) 2.04e-04 1.59e-02    0.276 1.64e-02   0.0
+  gen_block[31].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.54e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[31].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.811   12.255    1.036   0.7
+  gen_block[31].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.800    0.591   0.4
+  gen_block[31].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.95e-02    1.189   16.938    1.285   0.9
+  gen_block[30].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.48e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[30].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.811   12.254    1.036   0.7
+  gen_block[30].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.384    5.798    0.594   0.4
+  gen_block[30].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.93e-02    1.189   16.938    1.285   0.9
+  gen_block[29].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.44e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[29].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.809   12.255    1.034   0.7
+  gen_block[29].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.798    0.591   0.4
+  gen_block[29].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.07e-02    1.190   16.940    1.288   0.9
+  gen_block[28].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 8.21e-05 7.64e-02    0.633 7.71e-02   0.1
+  gen_block[28].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.811   12.255    1.036   0.7
+  gen_block[28].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.798    0.593   0.4
+  gen_block[28].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.01e-02    1.190   16.940    1.287   0.9
+  gen_block[27].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.84e-05 7.64e-02    0.633 7.71e-02   0.1
+  gen_block[27].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.813   12.256    1.040   0.7
+  gen_block[27].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.799    0.592   0.4
+  gen_block[27].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.81e-02    1.187   16.936    1.282   0.9
+  gen_block[26].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.91e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[26].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.808   12.254    1.032   0.7
+  gen_block[26].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.798    0.591   0.4
+  gen_block[26].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.93e-02    1.189   16.939    1.285   0.9
+  gen_block[25].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.36e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[25].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.255    1.036   0.7
+  gen_block[25].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.799    0.591   0.4
+  gen_block[25].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.77e-02    1.186   16.935    1.281   0.9
+  gen_block[24].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.10e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[24].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.812   12.255    1.039   0.7
+  gen_block[24].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[24].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.95e-02    1.189   16.939    1.285   0.9
+  gen_block[23].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.79e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[23].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.253    1.037   0.7
+  gen_block[23].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.384    5.799    0.594   0.4
+  gen_block[23].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.00e-02    1.189   16.937    1.286   0.9
+  gen_block[22].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.86e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[22].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.255    1.037   0.7
+  gen_block[22].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.798    0.591   0.4
+  gen_block[22].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.92e-02    1.188   16.937    1.285   0.9
+  gen_block[21].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.89e-05 7.64e-02    0.633 7.71e-02   0.1
+  gen_block[21].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.809   12.254    1.034   0.7
+  gen_block[21].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[21].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.91e-02    1.188   16.937    1.284   0.9
+  gen_block[20].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.95e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[20].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.810   12.255    1.035   0.7
+  gen_block[20].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.384    5.798    0.594   0.4
+  gen_block[20].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.93e-02    1.188   16.938    1.285   0.9
+  gen_block[19].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.58e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[19].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.809   12.254    1.033   0.7
+  gen_block[19].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.799    0.591   0.4
+  gen_block[19].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.99e-02    1.189   16.938    1.286   0.9
+  gen_block[18].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.40e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[18].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.255    1.037   0.7
+  gen_block[18].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.591   0.4
+  gen_block[18].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.90e-02    1.187   16.936    1.283   0.9
+  gen_block[17].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.53e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[17].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.810   12.253    1.035   0.7
+  gen_block[17].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.799    0.592   0.4
+  gen_block[17].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.93e-02    1.188   16.937    1.284   0.9
+  gen_block[16].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.69e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[16].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.812   12.256    1.038   0.7
+  gen_block[16].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[16].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.16e-02    1.191   16.939    1.289   0.9
+  gen_block[15].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.18e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[15].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.813   12.256    1.041   0.7
+  gen_block[15].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.796    0.592   0.4
+  gen_block[15].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.02e-02    1.189   16.938    1.286   0.9
+  gen_block[14].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.32e-05 7.64e-02    0.632 7.70e-02   0.1
+  gen_block[14].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.809   12.254    1.034   0.7
+  gen_block[14].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.797    0.593   0.4
+  gen_block[14].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.03e-02    1.189   16.937    1.286   0.9
+  gen_block[13].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 8.39e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[13].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.814   12.256    1.041   0.7
+  gen_block[13].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.384    5.798    0.594   0.4
+  gen_block[13].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.99e-02    1.188   16.937    1.285   0.9
+  gen_block[12].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.72e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[12].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.813   12.255    1.041   0.7
+  gen_block[12].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.384    5.800    0.593   0.4
+  gen_block[12].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.10e-02    1.190   16.939    1.288   0.9
+  gen_block[11].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.16e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[11].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.256    1.037   0.7
+  gen_block[11].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[11].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.86e-02    1.187   16.938    1.283   0.9
+  gen_block[10].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 8.04e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[10].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.255    1.037   0.7
+  gen_block[10].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.798    0.591   0.4
+  gen_block[10].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.08e-02    1.189   16.939    1.287   0.9
+  gen_block[9].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.44e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[9].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.812   12.255    1.039   0.7
+  gen_block[9].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[9].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.97e-02    1.189   16.938    1.285   0.9
+  gen_block[8].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 8.76e-05 7.64e-02    0.633 7.71e-02   0.1
+  gen_block[8].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.811   12.256    1.037   0.7
+  gen_block[8].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[8].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.03e-02    1.189   16.939    1.286   0.9
+  gen_block[7].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.86e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[7].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.811   12.255    1.037   0.7
+  gen_block[7].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.799    0.593   0.4
+  gen_block[7].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.03e-02    1.188   16.938    1.285   0.9
+  gen_block[6].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.43e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[6].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.812   12.256    1.038   0.7
+  gen_block[6].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.798    0.592   0.4
+  gen_block[6].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.01e-02    1.187   16.937    1.284   0.9
+  gen_block[5].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.41e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[5].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.812   12.255    1.039   0.7
+  gen_block[5].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.382    5.799    0.591   0.4
+  gen_block[5].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.92e-02    1.187   16.935    1.283   0.9
+  gen_block[4].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.85e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[4].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.215    0.813   12.256    1.040   0.7
+  gen_block[4].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.798    0.592   0.4
+  gen_block[4].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.99e-02    1.187   16.936    1.284   0.9
+  gen_block[3].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 6.71e-05 7.63e-02    0.632 7.70e-02   0.1
+  gen_block[3].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.212    0.809   12.255    1.034   0.7
+  gen_block[3].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.798    0.593   0.4
+  gen_block[3].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.03e-02    1.188   16.937    1.285   0.9
+  gen_block[2].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.64e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[2].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.214    0.812   12.255    1.038   0.7
+  gen_block[2].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.797    0.592   0.4
+  gen_block[2].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 7.96e-02    1.187   16.936    1.284   0.9
+  gen_block[1].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 7.34e-05 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[1].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.810   12.253    1.034   0.7
+  gen_block[1].inst_rg (gumbel_random_generator_U4_D16)    0.204    0.383    5.798    0.593   0.4
+  gen_block[1].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.06e-02    1.188   16.935    1.286   0.9
+  gen_block[0].inst_sort (global_sort_U4_LLMEM_ADDRW12_MIDX_W8_GLMEM_ADDRW12) 1.04e-04 7.64e-02    0.632 7.71e-02   0.1
+  gen_block[0].inst_su (gumbel_sampler_U4_N2_MIDX_W8_VID_W12_EVAL_W16)    0.213    0.811   12.256    1.036   0.7
+  gen_block[0].inst_rg (gumbel_random_generator_U4_D16)    0.203    0.383    5.799    0.592   0.4
+  gen_block[0].inst_cu (variable_block_U4_N2_DMEM_ADDR_W13_DMEM_DATA_W16_LLMEM_ADDR_W12_LLMEM_DATA_W8_LLMEM_SUB_NUM4_GLMEM_ADDR_W12_GLMEM_DATA_W8_IROM_ADDR_W14_IROM_DATA_W20) 8.16e-02    1.189   16.938    1.288   0.9
+1

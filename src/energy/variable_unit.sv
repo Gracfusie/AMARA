@@ -107,9 +107,9 @@ logic                           fetch_notgrant_flag;
 logic                           stall;
 assign instr_supply_stall_of = stall;
 logic                           F_en;
-logic [LABEL_MEM_ADDR_WIDTH:0]  F_address;
+logic [`ID_ADDR_H-`ID_ADDR_L:0] F_address;
 logic                           O_is_read;
-logic [LABEL_MEM_ADDR_WIDTH:0]  O_read_base_address;
+logic [`ID_ADDR_H-`ID_ADDR_L:0] O_read_base_address;
 logic                           O_is_model;
 logic [1:0]                     O_model_type;
 logic                           O_is_regoffset;
@@ -132,7 +132,7 @@ logic                           EB_phase_end;
 logic                           EB_batchfin;
 logic                           EB_varfin;
 logic [LABEL_MEM_ADDR_WIDTH-1:0] EB_vid;
-ctrl_pipeline inst_ctrl_pipeline (
+ctrl_pipeline #(.LOCAL_LABEL_ADDR_WIDTH(LABEL_MEM_ADDR_WIDTH)) inst_ctrl_pipeline (
     .clk                        (clk),
     .rst                        (rst),
     .stall_out                  (stall),
@@ -186,6 +186,7 @@ logic [DATA_MEM_DATA_WIDTH-1:0]     E_energy [0:SINGLE_UNIT_NUM-1];
 
 fetch_mem_c #(
     .LABEL_ADDR_WIDTH(LABEL_MEM_ADDR_WIDTH),
+    .GLOBAL_ADDR_WIDTH(GLOBAL_LABEL_MEM_ADDR_WIDTH),
     .LABEL_WIDTH(LABEL_MEM_DATA_WIDTH)
 ) inst_fetch_c (
     .clk                                (clk),

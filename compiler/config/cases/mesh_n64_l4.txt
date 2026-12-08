@@ -1,0 +1,4 @@
+# Per-workload manual-mapping profile.
+COLORING_ALGORITHM = 3
+PARTITIONING_ALGORITHM = 5
+MULTI_INIT = 0

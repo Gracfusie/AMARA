@@ -219,7 +219,7 @@ assign mc_gl_data='0;
 `ifdef FPGA_WORKFLOW
     initial $fatal(1,"multicast FPGA timing has not been validated");
 `endif
-first_read_multicast #(.B(B),.U(U),.AW(GLMEM_ADDR_W),.BANKS(GLMEM_SUB_NUM),
+first_read_multicast #(.B(B),.U(U),.AW(GLMEM_ADDR_W),.LAW(LLMEM_ADDR_W),.BANKS(GLMEM_SUB_NUM),
     .SLOTS(`MC_SLOTS),.RXDEPTH(`MC_RXDEPTH)
 `ifndef SYNTHESIS
     ,.INIT_FILE_PREFIX(INIT_FILE_PREFIX)

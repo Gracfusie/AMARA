@@ -1,0 +1,21 @@
+{
+  "iterations": 100,
+  "burnin": 0,
+  "thin": 1,
+  "temperature": {
+    "type": "linear",
+    "initial_temp": 2.0,
+    "final_temp": 0.1,
+    "total_iterations": 100
+  },
+  "backend": {
+    "device": "cpu",
+    "mode": "chromatic"
+  },
+  "init": "random",
+  "seed": 233,
+  "probability": false,
+  "verbose": true,
+  "stats": true,
+  "report_interval": 20
+}

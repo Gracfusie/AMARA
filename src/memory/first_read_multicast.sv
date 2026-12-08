@@ -2,7 +2,7 @@
 // One physical asynchronous GL read per bank/cycle, SLOTS finite records/bank,
 // one RX enqueue and one shared-SRAM write requester per block/cycle.
 module first_read_multicast #(
-    parameter B=4, U=4, AW=12, BANKS=16, SLOTS=4, RXDEPTH=4
+    parameter B=4, U=4, AW=12, LAW=12, BANKS=16, SLOTS=4, RXDEPTH=4
 `ifndef SYNTHESIS
     ,
     parameter string INIT_FILE_PREFIX="../hex/"
@@ -23,7 +23,7 @@ module first_read_multicast #(
     input logic [B*U-1:0] owner_commit,
     input logic [B*U-1:0][AW-1:0] owner_addr,
     output logic [B-1:0] rx_valid,
-    output logic [B-1:0][AW-1:0] rx_addr,
+    output logic [B-1:0][LAW-1:0] rx_addr,
     output logic [B-1:0][37:0] rx_data,
     input logic [B-1:0] rx_commit,
     input logic [B*U-1:0] owner_req,
@@ -41,7 +41,7 @@ logic [RIDW-1:0] record_for_gid [0:ENTRIES-1];
 logic version [0:ENTRIES-1];
 logic [B-1:0] subscribers [0:ENTRIES-1];
 logic [15:0] owner_phase [0:ENTRIES-1];
-logic [AW:0] reverse_map [0:B*ENTRIES-1];
+logic [LAW:0] reverse_map [0:B*ENTRIES-1];
 `endif
 logic active [0:RECORDS-1];
 logic [AW-1:0] gid [0:RECORDS-1];
@@ -52,7 +52,7 @@ integer free_record [0:BANKS-1], selected_client [0:BANKS-1];
 integer send_record [0:B-1];
 logic send_fire [0:B-1], pop_fire [0:B-1];
 integer rx_head [0:B-1], rx_tail [0:B-1], rx_count [0:B-1];
-logic [AW-1:0] q_addr [0:B-1][0:RXDEPTH-1];
+logic [LAW-1:0] q_addr [0:B-1][0:RXDEPTH-1];
 logic [37:0] q_data [0:B-1][0:RXDEPTH-1];
 integer q_record [0:B-1][0:RXDEPTH-1];
 logic [AW-1:0] q_gid [0:B-1][0:RXDEPTH-1];
@@ -87,7 +87,7 @@ end
 localparam BANK_BITS=$clog2(BANKS);
 wire [BANKS-1:0][B-1:0] route_mask;
 wire [BANKS-1:0][15:0] route_phase;
-wire [B-1:0][AW:0] route_reverse;
+wire [B-1:0][LAW:0] route_reverse;
 wire [BANKS-1:0] previous_version;
 wire [B*U-1:0] already_published, owner_in_flight, miss_in_flight, miss_pending;
 wire [BANKS-1:0][B*U-1:0] seen_in_bank;
@@ -132,9 +132,9 @@ for (genvar c=0;c<B*U;c++) begin : gen_state_lookup
 end
 for (genvar dest=0;dest<B;dest++) begin : gen_reverse_table
     wire [AW-1:0] address=gid[send_record[dest]];
-    amara_sram_1r1w #(.AW(AW),.DW(AW+1)) reverse_mem (
+    amara_sram_1r1w #(.AW(AW),.DW(LAW+1)) reverse_mem (
         .clk(clk),.we(mem_load[74] && mem_load[73:70]==8 && mem_load[69:64]==dest),
-        .wa(mem_load[38+:AW]),.wd(mem_load[0+:AW+1]),.ra(address),.rd(route_reverse[dest]));
+        .wa(mem_load[38+:AW]),.wd(mem_load[0+:LAW+1]),.ra(address),.rd(route_reverse[dest]));
 end
 `endif
 
@@ -294,11 +294,11 @@ always_ff @(posedge clk or posedge rst) begin
                 integer r,a;
                 r=send_record[b]; a=gid[r];
 `ifdef AMARA_ASIC
-                q_addr[b][rx_tail[b]]<=route_reverse[b][AW-1:0];
+                q_addr[b][rx_tail[b]]<=route_reverse[b][LAW-1:0];
 `else
-                if (!reverse_map[b*ENTRIES+a][AW])
+                if (!reverse_map[b*ENTRIES+a][LAW])
                     $fatal(1,"missing multicast reverse address");
-                q_addr[b][rx_tail[b]]<=reverse_map[b*ENTRIES+a][AW-1:0];
+                q_addr[b][rx_tail[b]]<=reverse_map[b*ENTRIES+a][LAW-1:0];
 `endif
                 q_data[b][rx_tail[b]]<=payload[r];
                 q_record[b][rx_tail[b]]<=r;

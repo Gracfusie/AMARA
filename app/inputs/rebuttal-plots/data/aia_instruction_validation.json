@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "cases": 6,
+  "cores": 96,
+  "debug_images_byte_identical": true,
+  "all_trace_words_match_images": true,
+  "all_KY_counts_match": true,
+  "window": "program start through GPIO completion; post-completion drain excluded",
+  "classification": "DWARF source regions; unmapped startup/header code classified as control",
+  "rows": [
+    {
+      "case": "queen13",
+      "updates": 1690,
+      "total_instructions": 2972096,
+      "compute_per_update": 870.0769230769231,
+      "sample_per_update": 350.26094674556214,
+      "control_per_update": 538.2988165680473,
+      "total_per_update": 1758.6366863905325,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    },
+    {
+      "case": "uf100",
+      "updates": 1000,
+      "total_instructions": 2090711,
+      "compute_per_update": 1514.28,
+      "sample_per_update": 64.43,
+      "control_per_update": 512.001,
+      "total_per_update": 2090.711,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    },
+    {
+      "case": "uf250",
+      "updates": 2500,
+      "total_instructions": 5070859,
+      "compute_per_update": 1500.472,
+      "sample_per_update": 66.402,
+      "control_per_update": 461.4696,
+      "total_per_update": 2028.3436,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    },
+    {
+      "case": "alarm",
+      "updates": 370,
+      "total_instructions": 496945,
+      "compute_per_update": 493.96216216216214,
+      "sample_per_update": 91.94864864864864,
+      "control_per_update": 757.1837837837838,
+      "total_per_update": 1343.0945945945946,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    },
+    {
+      "case": "water",
+      "updates": 320,
+      "total_instructions": 688600,
+      "compute_per_update": 1045.8125,
+      "sample_per_update": 101.09375,
+      "control_per_update": 1004.96875,
+      "total_per_update": 2151.875,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    },
+    {
+      "case": "andes",
+      "updates": 2230,
+      "total_instructions": 2184965,
+      "compute_per_update": 441.477130044843,
+      "sample_per_update": 65.89147982062781,
+      "control_per_update": 472.4363228699552,
+      "total_per_update": 979.8049327354261,
+      "unmapped_source_events": 32,
+      "scope": "native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores"
+    }
+  ]
+}

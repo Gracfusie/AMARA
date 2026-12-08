@@ -1,0 +1,32 @@
+{
+  "iterations": 10000,
+  "burnin": 200,
+  "thin": 50,
+  "temperature": 1.0,
+  "backend": {
+    "device": "cpu",
+    "mode": "sequential"
+  },
+  "sampler": "gibbs",
+  "sampler_mode": "hw",
+  "fix_param": {
+    "signed": true,
+    "int_bits": 7,
+    "frac_bits": 8
+  },
+  "gumbel_param": {
+    "u_width": 8,
+    "entry_count": 64,
+    "g_width": 16
+  },
+  "init": "random",
+  "seed": 42,
+  "use_energy": false,
+  "max_config": true,
+  "hw_shift_bias_enabled": false,
+  "verbose": true,
+  "output": "./out/bn_hw_samples.npy",
+  "trajectory_output_dir": "software/out/bn",
+  "posterior_analysis": true,
+  "report_interval": 1000
+}

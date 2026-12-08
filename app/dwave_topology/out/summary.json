@@ -1,0 +1,26 @@
+{
+  "pegasus": {
+    "family": "pegasus",
+    "m": 8,
+    "nodes": 1288,
+    "edges": 8804,
+    "is_connected": true,
+    "components": 1,
+    "degree_min": 6,
+    "degree_max": 15,
+    "degree_avg": 13.670807453416149,
+    "edge_list": "app/dwave_topology/out/pegasus_edgelist.txt"
+  },
+  "zephyr": {
+    "family": "zephyr",
+    "m": 8,
+    "nodes": 2176,
+    "edges": 20328,
+    "is_connected": true,
+    "components": 1,
+    "degree_min": 10,
+    "degree_max": 20,
+    "degree_avg": 18.683823529411764,
+    "edge_list": "app/dwave_topology/out/zephyr_edgelist.txt"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "reviewer": "C3",
+  "cases": [
+    "G22",
+    "G49",
+    "Queen13",
+    "uf100",
+    "uf250"
+  ],
+  "fixed": {
+    "chains": 16,
+    "burn": 2048,
+    "retained": 16384,
+    "temperature": 2.0,
+    "observables": [
+      "objective",
+      "label_v0",
+      "label_vN2",
+      "label_vN1"
+    ]
+  },
+  "pilot": {
+    "chains": 16,
+    "sweeps": 1000,
+    "seed": 91011
+  },
+  "holdout": {
+    "chains": 128,
+    "sweeps": [
+      200,
+      1000,
+      10000
+    ],
+    "seed": 92011
+  },
+  "matched_time": {
+    "gpu_sweeps": 10000,
+    "frequency_GHz": 1,
+    "scope": "software AMARA quality plus checked cycle rate; CUDA categorical quality plus archived graph c1 rate proxy; no setup/transfer cost"
+  },
+  "thresholds": "G49 fractions .95,.975,.99,1 of proven optimum6000; Queen conflicts<=0,1,5,10; SAT unsatisfied<=0,1,2,5; G22 pilot pooled-best fractions .95,.975,.99 with independent heldout seeds, not optimum claims",
+  "annealing": "T=2-1.9*(sweep-1)/max(1,total_sweeps-1); matched physical budget maps endpoints to each backend complete-sweep count",
+  "schedule": "backend-specific archived legal phases; no phase-identical claim",
+  "quality": "AMARA literal integer U8 iid software emulation executed on GPU; GPU FP32 categorical CUDA with Philox; persistent quality engine is not timing baseline",
+  "ess": "raw split Rhat and initial-positive monotone ESS diagnostic; NA if Rhat>1.05 or constant; no target-equivalence claim",
+  "queen": "T2 high-temperature diagnostic added prospectively; earlier T0.2 unresolved result retained in legacy figure"
+}

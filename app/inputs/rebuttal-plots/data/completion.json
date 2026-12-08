@@ -1,0 +1,236 @@
+{
+  "points": 15,
+  "passed": 15,
+  "finished": true,
+  "all_passed": true,
+  "audits": [
+    {
+      "case": "g6",
+      "blocks": 4,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g6",
+      "blocks": 8,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g6",
+      "blocks": 16,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g22",
+      "blocks": 4,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g6",
+      "blocks": 32,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true,
+        "reproduces_previous_32block": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g22",
+      "blocks": 8,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g22",
+      "blocks": 16,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g6",
+      "blocks": 64,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g49",
+      "blocks": 4,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g22",
+      "blocks": 32,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true,
+        "reproduces_previous_32block": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g49",
+      "blocks": 8,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g49",
+      "blocks": 16,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g49",
+      "blocks": 32,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true,
+        "reproduces_previous_32block": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g22",
+      "blocks": 64,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    },
+    {
+      "case": "g49",
+      "blocks": 64,
+      "checks": {
+        "strict_pass": true,
+        "actual_geometry": true,
+        "actual_modes": true,
+        "frozen_sources": true,
+        "frozen_inputs": true,
+        "owner_coverage": true,
+        "no_gl": true,
+        "fresh_operands": true
+      },
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "source": "/Users/graccy/Library/Fonts/Asap_Condensed-Regular.ttf",
+    "snapshot": "AsapCondensed-Regular.ttf",
+    "sha256": "7ae7e562f4c900c76465a5bbe1bf47af4d96ffa4eb7ea46bf6e67481056e577c",
+    "family": "Asap Condensed",
+    "postscript_name": "AsapCondensed-Regular",
+    "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "license_url": "https://openfontlicense.org"
+  },
+  {
+    "source": "/Users/graccy/Library/Fonts/Asap_Condensed-Italic.ttf",
+    "snapshot": "AsapCondensed-Italic.ttf",
+    "sha256": "74abefa9a6c8cec30aaa30924503500aaef0fdaf61c9111f66882ce2ae37addd",
+    "family": "Asap Condensed",
+    "postscript_name": "AsapCondensed-Italic",
+    "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "license_url": "https://openfontlicense.org"
+  },
+  {
+    "source": "/Users/graccy/Library/Fonts/Asap_Condensed-Bold.ttf",
+    "snapshot": "AsapCondensed-Bold.ttf",
+    "sha256": "a8f2d68b0a6a42305871abf94d54a9a0e9ff984965c62d3852fe283738952c1c",
+    "family": "Asap Condensed",
+    "postscript_name": "AsapCondensed-Bold",
+    "license": "This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org",
+    "license_url": "https://openfontlicense.org"
+  }
+]

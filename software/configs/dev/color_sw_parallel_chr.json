@@ -1,0 +1,37 @@
+{
+  "iterations": 1000,
+  "burnin": 0,
+  "thin": 1,
+  "temperature": {
+    "type": "parallel",
+    "swap_interval": 20,
+    "parallel_chains": 16,
+    "chain_workers": 16
+  },
+  "backend": {
+    "device": "gpu",
+    "mode": "chrmatical"
+  },
+  "sampler_mode": "sw",
+  "float_param": {
+    "dtype": "float64"
+  },
+  "fix_param": {
+    "signed": true,
+    "int_bits": 3,
+    "frac_bits": 8
+  },
+  "gumbel_param": {
+    "u_width": 8,
+    "entry_count": 64,
+    "g_width": 12
+  },
+  "max_config": true,
+  "mfc_config": "./software/configs/mfc_hyperparams.json",
+  "init": "random",
+  "seed": 233,
+  "probability": false,
+  "verbose": true,
+  "stats": true,
+  "report_interval": 50
+}

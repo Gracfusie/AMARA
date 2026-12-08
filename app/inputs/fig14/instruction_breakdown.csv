@@ -1,0 +1,7 @@
+case,updates,total_instructions,compute_per_update,sample_per_update,control_per_update,total_per_update,unmapped_source_events,scope
+queen13,1690,2972096,870.0769230769231,350.26094674556214,538.2988165680473,1758.6366863905325,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores
+uf100,1000,2090711,1514.28,64.43,512.001,2090.711,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores
+uf250,2500,5070859,1500.472,66.402,461.4696,2028.3436,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores
+alarm,370,496945,493.96216216216214,91.94864864864864,757.1837837837838,1343.0945945945946,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores
+water,320,688600,1045.8125,101.09375,1004.96875,2151.875,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores
+andes,2230,2184965,441.477130044843,65.89147982062781,472.4363228699552,979.8049327354261,32,native execution/writeback trace; DWARF source regions; full program window; includes all 16 cores

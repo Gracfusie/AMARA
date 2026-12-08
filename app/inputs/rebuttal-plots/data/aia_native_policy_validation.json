@@ -1,0 +1,281 @@
+{
+  "status": "PASS",
+  "cases": 6,
+  "checks": [
+    {
+      "case": "queen13",
+      "status": "PASS",
+      "numeric": {
+        "source_sha256": "e115cd651a0f25f5ac89dcf3bc394b51026c47b96fe7e74110e395bc3653876a",
+        "states_per_sweep": 40,
+        "nodes": 169,
+        "lut": "Q23 exp2(-x), 16 entries, Q8 input, clip at 15",
+        "rows": [
+          {
+            "sweep": 1,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011216278204686233,
+            "max_tvd": 0.014151510183289443,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 2,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.01120759511748712,
+            "max_tvd": 0.014028986759728112,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 3,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.01122853217550783,
+            "max_tvd": 0.013998137151977225,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 4,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011219118420671349,
+            "max_tvd": 0.014024572625957053,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 5,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011237194136970701,
+            "max_tvd": 0.014151510183289443,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 6,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011238940351136048,
+            "max_tvd": 0.014099073038904243,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 7,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011234920431433492,
+            "max_tvd": 0.01399403939912976,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 8,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011236647303512957,
+            "max_tvd": 0.014081017432758716,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 9,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011211712117829176,
+            "max_tvd": 0.013980333848455938,
+            "clipped_candidate_count": 0
+          },
+          {
+            "sweep": 10,
+            "temperature": 2.0476190476190474,
+            "q8_scale": 180,
+            "mean_tvd": 0.011237939840560169,
+            "max_tvd": 0.014028986759728112,
+            "clipped_candidate_count": 0
+          }
+        ]
+      },
+      "probe": {
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "first_slot": 0,
+        "first_node": 84
+      },
+      "quality": {
+        "final_conflicting_edges": 180
+      },
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 504709,
+      "policy_adapter": "MRF blanket size = 1 + conflict-graph degree; native policy, not native end-to-end compiler"
+    },
+    {
+      "case": "uf100",
+      "status": "PASS",
+      "numeric": {
+        "status": "PASS",
+        "candidate_checks": 8000,
+        "trials": 40,
+        "max_observed_conditional_tvd": 0.010946061049132871,
+        "undefined_zero_support_conditionals": 0,
+        "clipped_candidates": 0,
+        "scope": "random and initial states; exact packed candidate costs; not RTL operand freshness or distribution validation"
+      },
+      "probe": {
+        "probe_core": 5,
+        "first_slot": 0,
+        "first_node": 32,
+        "cardinality": 2,
+        "observed_costs": [
+          0,
+          185
+        ],
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "scope": "first core-5 event only; earlier dependent states are not reconstructed"
+      },
+      "quality": {},
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 393021,
+      "policy_adapter": "MRF blanket size = 1 + conflict-graph degree; native policy, not native end-to-end compiler"
+    },
+    {
+      "case": "uf250",
+      "status": "PASS",
+      "numeric": {
+        "status": "PASS",
+        "candidate_checks": 20000,
+        "trials": 40,
+        "max_observed_conditional_tvd": 0.01220903322807626,
+        "undefined_zero_support_conditionals": 0,
+        "clipped_candidates": 0,
+        "scope": "random and initial states; exact packed candidate costs; not RTL operand freshness or distribution validation"
+      },
+      "probe": {
+        "probe_core": 5,
+        "first_slot": 0,
+        "first_node": 155,
+        "cardinality": 2,
+        "observed_costs": [
+          0,
+          740
+        ],
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "scope": "first core-5 event only; earlier dependent states are not reconstructed"
+      },
+      "quality": {},
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 860871,
+      "policy_adapter": "MRF blanket size = 1 + conflict-graph degree; native policy, not native end-to-end compiler"
+    },
+    {
+      "case": "alarm",
+      "status": "PASS",
+      "numeric": {
+        "status": "PASS",
+        "candidate_checks": 4200,
+        "trials": 40,
+        "max_observed_conditional_tvd": 0.005676855895196446,
+        "undefined_zero_support_conditionals": 3,
+        "clipped_candidates": 140,
+        "scope": "random and initial states; exact packed candidate costs; not RTL operand freshness or distribution validation"
+      },
+      "probe": {
+        "probe_core": 5,
+        "first_slot": 0,
+        "first_node": 24,
+        "cardinality": 3,
+        "observed_costs": [
+          0,
+          3840,
+          3840
+        ],
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "scope": "first core-5 event only; earlier dependent states are not reconstructed"
+      },
+      "quality": {
+        "final_log_joint_probability": -6.250347477330983
+      },
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 127440,
+      "policy_adapter": "none; native BN topology and MarkovBlanket"
+    },
+    {
+      "case": "water",
+      "status": "PASS",
+      "numeric": {
+        "status": "PASS",
+        "candidate_checks": 4640,
+        "trials": 40,
+        "max_observed_conditional_tvd": 0.003969655327776503,
+        "undefined_zero_support_conditionals": 662,
+        "clipped_candidates": 1975,
+        "scope": "random and initial states; exact packed candidate costs; not RTL operand freshness or distribution validation"
+      },
+      "probe": {
+        "probe_core": 5,
+        "first_slot": 0,
+        "first_node": 10,
+        "cardinality": 4,
+        "observed_costs": [
+          2289,
+          0,
+          3840,
+          3840
+        ],
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "scope": "first core-5 event only; earlier dependent states are not reconstructed"
+      },
+      "quality": {
+        "final_log_joint_probability": -9.51105439571218
+      },
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 179871,
+      "policy_adapter": "none; native BN topology and MarkovBlanket"
+    },
+    {
+      "case": "andes",
+      "status": "PASS",
+      "numeric": {
+        "status": "PASS",
+        "candidate_checks": 17840,
+        "trials": 40,
+        "max_observed_conditional_tvd": 0.0027382256297918822,
+        "undefined_zero_support_conditionals": 383,
+        "clipped_candidates": 1908,
+        "scope": "random and initial states; exact packed candidate costs; not RTL operand freshness or distribution validation"
+      },
+      "probe": {
+        "probe_core": 5,
+        "first_slot": 0,
+        "first_node": 75,
+        "cardinality": 2,
+        "observed_costs": [
+          0,
+          512
+        ],
+        "observed_cost_to_weights": "PASS",
+        "source_conditional_checked": true,
+        "scope": "first core-5 event only; earlier dependent states are not reconstructed"
+      },
+      "quality": {
+        "final_log_joint_probability": -111.14278887940362
+      },
+      "initial_state_matches_tuned": true,
+      "dependency_safe": true,
+      "source_hashes_match": true,
+      "cycles": 521290,
+      "policy_adapter": "none; native BN topology and MarkovBlanket"
+    }
+  ]
+}

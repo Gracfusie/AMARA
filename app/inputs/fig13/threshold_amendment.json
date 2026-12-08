@@ -1,0 +1,29 @@
+{
+  "reason": "Original G22 pilot-relative thresholds .95/.975/.99 all produced 128/128 on both backends even at 200 sweeps. Preserve those runs and confirm stricter pilot-derived targets using fresh seeds.",
+  "case": "G22",
+  "pilot_best": 13358,
+  "targets": [
+    12691,
+    13025,
+    13225,
+    13325,
+    13345,
+    13358
+  ],
+  "fractions": [
+    0.95,
+    0.975,
+    0.99,
+    0.9975,
+    0.999,
+    1.0
+  ],
+  "rounding": "ceil(fraction * independent original pilot best)",
+  "basis": "independent pilot best=13358; amended stricter thresholds with new heldout seed family; not known optimum",
+  "seed_base": 112011,
+  "same_sweep_seed": "112011 + sweep_budget",
+  "matched_time_seed": 122011,
+  "restarts": 128,
+  "original_results_preserved": true,
+  "selected_before_confirmation_execution": true
+}

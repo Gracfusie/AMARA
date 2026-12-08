@@ -1,4 +1,20 @@
+`ifdef AMARA_WIDE_ADDRESS
+`define INSTR_WIDTH 21
+`define ID_R_OPR_L      16
+`define ID_R_OPR_H      19
+`define ID_IM_FUNC_L    16
+`define ID_IM_FUNC_H    20
+`define ID_ADDR_H       15
+`define IADDR_WIDTH     14
+`else
 `define INSTR_WIDTH 20
+`define ID_R_OPR_L      15
+`define ID_R_OPR_H      18
+`define ID_IM_FUNC_L    15
+`define ID_IM_FUNC_H    19
+`define ID_ADDR_H       14
+`define IADDR_WIDTH     13
+`endif
 
 // opcode 2bit
 `define ID_OP_L     0
@@ -7,13 +23,8 @@
 `define OP_IM       2'b01 // immediate accumulation operation
 `define OP_CTRL     2'b11 // control operation
 
-// function 5bit, address 13bit
-`define ID_R_OPR_L      15
-`define ID_R_OPR_H      18
-`define ID_IM_FUNC_L    15
-`define ID_IM_FUNC_H    19
+// The operand address starts immediately after the opcode.
 `define ID_ADDR_L       2
-`define ID_ADDR_H       14
 
 `define FUNC_DATA       5'b10000
 `define FUNC_DATA_COND  5'b10001
@@ -27,8 +38,6 @@
 `define FUNC_FTMP_AND_NCL 5'b01111
 `define FUNC_SMOOTH_P_B 5'b00110
 `define FUNC_QUBO_B     5'b00111
-
-`define IADDR_WIDTH     13
 
 `define FUNC_CTRL_BATCH_FINISH  5'b01000
 `define FUNC_CTRL_ALL_FINISH    5'b01001

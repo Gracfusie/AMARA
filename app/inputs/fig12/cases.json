@@ -1,0 +1,68 @@
+{
+  "G6": {
+    "profile": "stream",
+    "max_config": 1,
+    "blocks": 32,
+    "variables": 800
+  },
+  "G22": {
+    "profile": "stream",
+    "max_config": 1,
+    "blocks": 32,
+    "variables": 2000
+  },
+  "G49": {
+    "profile": "stream",
+    "max_config": 1,
+    "blocks": 32,
+    "variables": 3000
+  },
+  "Queen13": {
+    "profile": "legacy20",
+    "max_config": 1,
+    "blocks": 4,
+    "variables": 169
+  },
+  "uf100": {
+    "profile": "legacy20",
+    "max_config": 0,
+    "blocks": 4,
+    "variables": 100
+  },
+  "uf250": {
+    "profile": "legacy20",
+    "max_config": 0,
+    "blocks": 4,
+    "variables": 250
+  },
+  "Pegasus": {
+    "profile": "stream",
+    "max_config": 1,
+    "blocks": 32,
+    "variables": 1288
+  },
+  "Zephyr": {
+    "profile": "stream",
+    "max_config": 1,
+    "blocks": 32,
+    "variables": 2176
+  },
+  "Alarm": {
+    "profile": "legacy20",
+    "max_config": 1,
+    "blocks": 4,
+    "variables": 37
+  },
+  "Water": {
+    "profile": "legacy20",
+    "max_config": 1,
+    "blocks": 4,
+    "variables": 32
+  },
+  "Andes": {
+    "profile": "legacy20",
+    "max_config": 1,
+    "blocks": 4,
+    "variables": 223
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "case": "G22",
+    "n": 2000,
+    "maximize": true,
+    "temperature": 2.0,
+    "cycles": 2087.8,
+    "gpu_sweep_rate": 8566.073445
+  },
+  {
+    "case": "G49",
+    "n": 3000,
+    "maximize": true,
+    "temperature": 2.0,
+    "cycles": 211.7,
+    "gpu_sweep_rate": 121900.4206
+  },
+  {
+    "case": "Queen13",
+    "n": 169,
+    "maximize": true,
+    "temperature": 2.0,
+    "cycles": 7289.1,
+    "gpu_sweep_rate": 4310.735421893492
+  },
+  {
+    "case": "uf100",
+    "n": 100,
+    "maximize": false,
+    "temperature": 2.0,
+    "cycles": 962.1,
+    "gpu_sweep_rate": 11929.06535
+  },
+  {
+    "case": "uf250",
+    "n": 250,
+    "maximize": false,
+    "temperature": 2.0,
+    "cycles": 1369.1,
+    "gpu_sweep_rate": 10079.189456
+  }
+]

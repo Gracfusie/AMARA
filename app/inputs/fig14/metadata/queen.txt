@@ -1,0 +1,5 @@
+Total Variables: 169
+Total Blocks: 4
+Total Phases: 19
+Avg Factors Per Variable Update: 39.384615
+Avg Instructions Per Variable Update: 282.692308

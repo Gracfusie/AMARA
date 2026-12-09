@@ -75,6 +75,15 @@ python script/extract_table1.py \
   "$r/component-power.rpt"
 ```
 
+**Extract archived CPU/GPU baselines.** When collection uses archived baselines, it extracts compilation times for Fig. 11 and throughput for Fig. 12 from historical measurement records. To write the baseline tables separately, run:
+
+```bash
+python script/tools.pyz generate/endpoints \
+  --paper-sources --baseline-only --out run/baselines
+```
+
+The tables are written under `run/baselines/fig11/` and `run/baselines/fig12/`. See [the baseline records](out/baseline-record/README.md) for the measurement sources.
+
 **Collect fresh data for Figs. 10–16.** The following command compiles the AMARA workloads, simulates the RTL, measures the CPU/GPU baselines, and collects Fig. 13 trajectories. Set the tool paths and the prebuilt AIA simulator path as described in [docs/GENERATING.md](docs/GENERATING.md).
 
 ```bash

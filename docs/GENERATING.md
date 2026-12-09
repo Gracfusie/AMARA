@@ -12,7 +12,7 @@ bash script/plot.sh --source fresh
 
 The simulation-only workflow runs ten sweeps per configuration for Figs. 10, 12, 14, 15 and 16. Fig. 10 models the steady window from sweeps 2–10. The collector audits the raw measurements in `run/measurements/` and assembles the figure tables in `run/csv/`. The derived ratios use the archived software and external CV32E40P/AIA measurements. Fig. 14 records whether the current AMARA mapping and initial labels match the fixed CV32E40P firmware inputs. Compiler-derived fields for the simulated images are available in the raw reports. Use `bash script/plot.sh --source archived` to draw the bundled results from `out/csv/`.
 
-Without `--simulation-only`, the default selection is Figs. 10, 11, 12, 14, 15 and 16. Fig. 14 uses archived external accelerator measurements by default. Pass `--aia-build` to measure them. The default Fig. 11/12 software baselines come from the Numba revision, the JAX timing workbook and archived MLIR GPU dispatch times. Fig. 13 is a separate software-trajectory experiment with its own rate calibration. Select it explicitly and pass `--trajectory-device` to collect it.
+Without `--simulation-only`, the default selection is Figs. 10, 11, 12, 14, 15 and 16. Fig. 14 uses archived external accelerator measurements by default. Pass `--aia-build` to measure them. The default Fig. 11/12 software baselines come from archived Numba measurements, the JAX timing workbook and archived MLIR GPU dispatch times. Fig. 13 is a separate software-trajectory experiment with its own rate calibration. Select it explicitly and pass `--trajectory-device` to collect it.
 
 `script/tools.pyz` bundles the experiment commands and extracts sources for subprocesses under `run/tool-cache/`. Run `bash script/collect.sh --help` and `bash script/plot.sh --help` for the two entry points.
 
@@ -64,9 +64,16 @@ Use Python 3.12 and the dependencies in `requirements.txt` for the RTL and analy
 
 For the rebuttal's archived software timings, pass `--paper-software` to `all` or `collect` for Figs. 11 and 12. Fig. 11 combines them with native AMARA timing, and Fig. 12 combines them with measured RTL throughput. For Fig. 13, `--archived-traces` recomputes statistics from the bundled trajectories. Run `python script/tools.pyz verify_current` to verify the compiler and RTL identities, completed sweep sequences and simulation log checksums. The separate `generate/verify` command compares historical tables to paper references. The [plotting notes](PLOTTING.md) give the font and rendering environments.
 
-## December Numba revision
+## Extract archived CPU and GPU baselines
 
-The default figure driver uses the revised Numba measurements in `app/inputs/numba-revision/`. Its `measurements.csv` lists the original and revised values, units, chain counts and model hashes. Figure 11 replaces the two Numba JIT columns for all workloads. Figure 12 replaces CPU sequential/chromatic and GPU single-chain throughput for all workloads and both replicated Water endpoints. The remaining ten replicated Numba baselines retain their archived rates. Figure 1 incorporates the two fresh G1 rates, which preserve the plotted GSet bin medians. The December run used Numba 0.65.0, NumPy 2.4.4, 25 CPU threads, a Xeon Platinum 8470Q and an RTX 5090 at default GPU clocks. The individual benchmark commands below run the same collectors. The workbook, `--paper-sources` generator, strict verifier and historical comparisons below refer to the pre-revision archive.
+```bash
+python script/tools.pyz generate/endpoints \
+  --paper-sources --baseline-only --out run/baselines
+```
+
+The command writes software compilation times in seconds to `run/baselines/fig11/fig11.csv`. It writes software throughput in MSps to `run/baselines/fig12/throughput_rendering.csv` and the one- and 1,024-chain MCMC-IR GPU breakdown to `run/baselines/fig12/throughput_mlir_chains.csv`. The command uses Python and the bundled records. Fig. 11 collection joins the extracted timings to native AMARA timing. Both Fig. 12 collection modes that use archived baselines join the extracted software rates to measured AMARA throughput.
+
+The extractor reads the December Numba single-chain measurements and replicated Water endpoints from `out/baseline-record/autodl-1207/`, the other replicated Numba rates from `app/inputs/fig12/throughput_rendering.csv`, the THRML/JAX times and rates from `app/inputs/workbooks/fixed_benchmark.xlsx`, and the MCMC-IR dispatch times from `app/inputs/generation/software-sources.zip`. The [baseline records](../out/baseline-record/README.md) describe the archived runs. The revision summary in `app/inputs/numba-revision/measurements.csv` lists the original and revised Numba values, units, chain counts and model hashes. Figure 1 incorporates two new G1 rates that preserve the plotted GSet bin medians.
 
 ## Representative run
 
